@@ -1,0 +1,234 @@
+{
+ "approval_receipts": [
+  {
+   "document": {
+    "approval_sha256": "3a67ae60ee1d6ae309a99c00f9daedc3771a3564349f9880ba0e7113253679d4",
+    "kid": "453261df22b5d404",
+    "schema": "chutes-key-vault/approval-receipt/v1",
+    "sequence": 1,
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "signature": "-J-AFAmTakaoXy9qvOdSPYtiMS6C__AfkQc-YRMDu2Zr5a_OHAuix1n-ykJ2hHN--V5EHeyN9e1N9n5x-t_yCA"
+  },
+  {
+   "document": {
+    "approval_sha256": "73845e39e026938030a7397f347bea0446c4adb9e4d4fd7763599e0ecac9c1b3",
+    "kid": "453261df22b5d404",
+    "schema": "chutes-key-vault/approval-receipt/v1",
+    "sequence": 2,
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "signature": "wSp5IoNOun3BJUzUvXFyW7zZ8c3n017zzmJyHbIlvfBnO7-ZkJs1mXKN176YN3A99tIJYnoyxPGpqtsIkHwiAw"
+  }
+ ],
+ "approvals": [
+  {
+   "approval_sha256": "3a67ae60ee1d6ae309a99c00f9daedc3771a3564349f9880ba0e7113253679d4",
+   "canonical": "{\"images\":[\"sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599\"],\"issued_at\":1795000000,\"owner_id\":\"b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e\",\"schema\":\"chutes-volume-approval/v1\",\"sequence\":1,\"ssh_keys\":[],\"volume_id\":\"3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60\"}",
+   "document": {
+    "images": [
+     "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599"
+    ],
+    "issued_at": 1795000000,
+    "owner_id": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+    "schema": "chutes-volume-approval/v1",
+    "sequence": 1,
+    "ssh_keys": [],
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "signed": {
+    "document": {
+     "images": [
+      "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599"
+     ],
+     "issued_at": 1795000000,
+     "owner_id": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "schema": "chutes-volume-approval/v1",
+     "sequence": 1,
+     "ssh_keys": [],
+     "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+    },
+    "signature": "U1RQnBVw8pclZuEypEE-3eB9fKTm_aLWvx6b1BCQN5--tYOngxkwWkzTnYFRQPel84uvsRy7KVKGSm14gEHlAQ"
+   },
+   "signed_message_hex": "6368757465732d766f6c756d652d617070726f76616c2f7631007b22696d61676573223a5b227368613235363a33343035366437343731633362633034383935643933613236386237313335653535383935323363323636383566313835336463333930656234303335353939225d2c226973737565645f6174223a313739353030303030302c226f776e65725f6964223a2262386534643163322d376133662d346535622d396436632d306631613262336334643565222c22736368656d61223a226368757465732d766f6c756d652d617070726f76616c2f7631222c2273657175656e6365223a312c227373685f6b657973223a5b5d2c22766f6c756d655f6964223a2233663063396135322d366431652d346237612d396332662d386535643161376234633630227d"
+  },
+  {
+   "approval_sha256": "73845e39e026938030a7397f347bea0446c4adb9e4d4fd7763599e0ecac9c1b3",
+   "canonical": "{\"images\":[\"sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599\",\"sha256:5de3ab0d8174f6c3e4b9fd182f79863825227c6f548a4772849f3d95e89e8421\"],\"issued_at\":1795003600,\"owner_id\":\"b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e\",\"schema\":\"chutes-volume-approval/v1\",\"sequence\":2,\"ssh_keys\":[\"ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBI5TO2+gv3tGJbswZnwB+2B++fi4qA/vWzAGKHAxh7Kjc+sdveAzGDZtBp+DpvWQAFPHNjPLBBshxV4ahsH0ALQ=\",\"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL2RctQAUSP4dXQvOhMTLcvH8NXWdEzxY5jhSQwwAOP4\"],\"volume_id\":\"3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60\"}",
+   "document": {
+    "images": [
+     "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "sha256:5de3ab0d8174f6c3e4b9fd182f79863825227c6f548a4772849f3d95e89e8421"
+    ],
+    "issued_at": 1795003600,
+    "owner_id": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+    "schema": "chutes-volume-approval/v1",
+    "sequence": 2,
+    "ssh_keys": [
+     "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBI5TO2+gv3tGJbswZnwB+2B++fi4qA/vWzAGKHAxh7Kjc+sdveAzGDZtBp+DpvWQAFPHNjPLBBshxV4ahsH0ALQ=",
+     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL2RctQAUSP4dXQvOhMTLcvH8NXWdEzxY5jhSQwwAOP4"
+    ],
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "signed": {
+    "document": {
+     "images": [
+      "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+      "sha256:5de3ab0d8174f6c3e4b9fd182f79863825227c6f548a4772849f3d95e89e8421"
+     ],
+     "issued_at": 1795003600,
+     "owner_id": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "schema": "chutes-volume-approval/v1",
+     "sequence": 2,
+     "ssh_keys": [
+      "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBI5TO2+gv3tGJbswZnwB+2B++fi4qA/vWzAGKHAxh7Kjc+sdveAzGDZtBp+DpvWQAFPHNjPLBBshxV4ahsH0ALQ=",
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL2RctQAUSP4dXQvOhMTLcvH8NXWdEzxY5jhSQwwAOP4"
+     ],
+     "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+    },
+    "signature": "YO5GzfQuLkOm1-6Wd83PgJkUGVvPnIjZMtCjmb2K4oW0UAzUYjklDMH1Fk8UndELJKgoMtF3WL0fXi1B3W2PCg"
+   },
+   "signed_message_hex": "6368757465732d766f6c756d652d617070726f76616c2f7631007b22696d61676573223a5b227368613235363a33343035366437343731633362633034383935643933613236386237313335653535383935323363323636383566313835336463333930656234303335353939222c227368613235363a35646533616230643831373466366333653462396664313832663739383633383235323237633666353438613437373238343966336439356538396538343231225d2c226973737565645f6174223a313739353030333630302c226f776e65725f6964223a2262386534643163322d376133662d346535622d396436632d306631613262336334643565222c22736368656d61223a226368757465732d766f6c756d652d617070726f76616c2f7631222c2273657175656e6365223a322c227373685f6b657973223a5b2265636473612d736861322d6e6973747032353620414141414532566a5a484e684c584e6f59544974626d6c7a644841794e54594141414149626d6c7a644841794e54594141414242424935544f322b67763374474a6273775a6e77422b32422b2b66693471412f76577a41474b48417868374b6a632b73647665417a47445a7442702b4470765751414650484e6a504c424273687856346168734830414c513d222c227373682d65643235353139204141414143334e7a6143316c5a4449314e54453541414141494c32526374514155535034645851764f684d544c637648384e585764457a7859356a6853517777414f5034225d2c22766f6c756d655f6964223a2233663063396135322d366431652d346237612d396332662d386535643161376234633630227d"
+  }
+ ],
+ "creation_receipt": {
+  "document": {
+   "approval_key": "AHTjhUGKLa3zFJQIKnOyG0-hBjk7U_y9DLkk_OgvzTE",
+   "kid": "453261df22b5d404",
+   "owner_id": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+   "schema": "chutes-key-vault/creation-receipt/v1",
+   "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+  },
+  "signature": "9ZTj2V3ubEgtBBViuNdS1kt6c8S2C4iILnqTfACu4dZKKJuK7BKTU6rN_Dg25AqYUSTdOoQzKOdLiLo8UK7dAw"
+ },
+ "invalid_approvals": [
+  {
+   "code": "approval_invalid",
+   "signed": {
+    "document": {
+     "images": [
+      "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599"
+     ],
+     "issued_at": 1795000000,
+     "owner_id": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "schema": "chutes-volume-approval/v1",
+     "sequence": 1,
+     "ssh_keys": [],
+     "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+    },
+    "signature": "Vs3VB5yvkAEX3MTtJSDKumb25wDvRxtt-Jr1Yi2FTn9QL6B9WSeeeSNPCj80AzCvkmHk835ZmMgooP126bsyDg"
+   },
+   "why": "signed by another approval key"
+  },
+  {
+   "code": "approval_invalid",
+   "signed": {
+    "document": {
+     "images": [
+      "sha256:5de3ab0d8174f6c3e4b9fd182f79863825227c6f548a4772849f3d95e89e8421",
+      "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599"
+     ],
+     "issued_at": 1795003600,
+     "owner_id": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "schema": "chutes-volume-approval/v1",
+     "sequence": 2,
+     "ssh_keys": [
+      "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBI5TO2+gv3tGJbswZnwB+2B++fi4qA/vWzAGKHAxh7Kjc+sdveAzGDZtBp+DpvWQAFPHNjPLBBshxV4ahsH0ALQ=",
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL2RctQAUSP4dXQvOhMTLcvH8NXWdEzxY5jhSQwwAOP4"
+     ],
+     "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+    },
+    "signature": "LKHX6OUZ7nFvvV9f4t9g-0edkkB4-s9c4xAaeAr53ca8fmx1s_7xYVzttiYjnAIgTdDpqJf5Olc5Ok4OYXhyCg"
+   },
+   "why": "images not in ascending order"
+  },
+  {
+   "code": "approval_invalid",
+   "signed": {
+    "document": {
+     "images": [
+      "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599"
+     ],
+     "issued_at": 1795000000,
+     "owner_id": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "schema": "chutes-volume-approval/v1",
+     "sequence": 1,
+     "ssh_keys": [
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL2RctQAUSP4dXQvOhMTLcvH8NXWdEzxY5jhSQwwAOP4 me@laptop"
+     ],
+     "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+    },
+    "signature": "BGXlg-DaxV-jdykbP6aZGk3SswDFxucCbC6-DyRj2OOURkV-rmRrkuRKKGH_k8TD7lssb4a9W6Ii3v0Mw0yfBA"
+   },
+   "why": "an SSH key with a comment"
+  },
+  {
+   "code": "approval_invalid",
+   "signed": {
+    "document": {
+     "images": [
+      "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599"
+     ],
+     "issued_at": 1795000000,
+     "owner_id": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "schema": "chutes-volume-approval/v1",
+     "sequence": 1,
+     "ssh_keys": [],
+     "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+    },
+    "signature": "Mkidxf0N1q0iesIsv9LkWTf37h29CtBvgMxyawMyq_9_Xhf0Ov_Eud5xtQzAT1DseQ20UQTmVNvwNH7Hsd5ZCA"
+   },
+   "why": "signature over the canonical bytes without the schema prefix"
+  },
+  {
+   "code": "approval_invalid",
+   "signed": {
+    "document": {
+     "images": [
+      "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599"
+     ],
+     "issued_at": 1795000000,
+     "owner_id": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "schema": "chutes-volume-approval/v1",
+     "sequence": 1,
+     "ssh_keys": [],
+     "volume_id": "vol-other"
+    },
+    "signature": "xPb8mb6HT7cJj_vagZByIQARgq69ZYBfBnfpUOYLyDFJJFhZNe629oc8GJw8FhnDSeveR6vMIKOwadJwCZlwBQ"
+   },
+   "why": "another volume"
+  }
+ ],
+ "note": "test-only keys; generated by tests/fixtures/generate_volume_approval_vectors.py",
+ "phrase": {
+  "approval_key": "AHTjhUGKLa3zFJQIKnOyG0-hBjk7U_y9DLkk_OgvzTE",
+  "approval_seed_hex": "e648f55bc1815277f089e777bfa997b6dacc862559a754201c5b7c18256623e1",
+  "entropy_hex": "cb60dbbc49b7eafbd9785fb21a311f4ad9971ebbbd58fc340d5117be056fd77a",
+  "hkdf": {
+   "info": "volume-approval/v1",
+   "length": 32,
+   "salt": "chutes-owner-key/v1"
+  },
+  "words": "slice almost upper nature leaf law grass armor rare spice elephant noble offer monster upon prison wire parrot february control theory retire fuel dog"
+ },
+ "schema": "chutes-volume-approval-vectors/v1",
+ "service": {
+  "kid": "453261df22b5d404",
+  "master_hex": "2d9f19848924d98b5201ea6b45a6908d3bb2e8c4ceaf546653dc78a63adf3a06",
+  "public_key": "-321arzrxTHIlHgiSa1XGm9-9UxTOKVv4_lqB3Cwp1U"
+ },
+ "ssh_keys": [
+  {
+   "line": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIL2RctQAUSP4dXQvOhMTLcvH8NXWdEzxY5jhSQwwAOP4",
+   "sha256": "1b0ac008817f5e9cf05043ed1482e13813b3530b1b7f73452f3848995547bc54"
+  },
+  {
+   "line": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEtM2F5ZctZFmK5knqEFKAlnriwAETm6ACIQFF52U5Gr",
+   "sha256": "a3813ef416b1e3d4ec937b45a7aadf4ba1e249297c17ccf9e1e464dda1a12e5f"
+  },
+  {
+   "line": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBI5TO2+gv3tGJbswZnwB+2B++fi4qA/vWzAGKHAxh7Kjc+sdveAzGDZtBp+DpvWQAFPHNjPLBBshxV4ahsH0ALQ=",
+   "sha256": "751243d54c8142d7ea001e23f3c51d3b751e67d29c241bcaf647b51c3e0a3818"
+  }
+ ]
+}

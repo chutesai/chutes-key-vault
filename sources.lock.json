@@ -1,0 +1,18 @@
+{
+  "schema": "chutes.vendored-sources.v1",
+  "sources": [
+    {
+      "name": "chutes-attest",
+      "repository": "https://github.com/chutesai/chutes-attest",
+      "commit": "68b8c85979fdb11b3ae6ed6123fee9a864116ed2",
+      "paths": [
+        {
+          "from": "chutes_attest",
+          "to": "src/chutes-attest/chutes_attest",
+          "object": "877a8416c7d9da3714aa64d085c153973bf8de89",
+          "sha256": "c0a6475239794dd6e8a9888a01593221e9dd55f5f58b397267cc2330881ac649"
+        }
+      ]
+    }
+  ]
+}

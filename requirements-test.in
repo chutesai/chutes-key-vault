@@ -1,0 +1,8 @@
+# The test environment: the image's packages at the image's versions, and pytest.
+-c images/key-vault/requirements.lock
+dcap-qvl
+cryptography
+httpx
+pydantic
+pytest==8.4.2
+pytest-asyncio==1.2.0

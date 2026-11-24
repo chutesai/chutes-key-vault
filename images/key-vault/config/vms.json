@@ -1,0 +1,22 @@
+{
+  "approval_prefix": "approvals/",
+  "attestation_audience": "https://vms.chutes.ai/key-vault",
+  "backup_bucket": "chutes-vms-vault-backup",
+  "backup_object": "master/v1",
+  "catalog": {
+    "audience": "https://vms.chutes.ai",
+    "environment": "vms",
+    "publisher_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEk0uYs0ozoN2/Az8JscAC0uIOOI6I\nH8iBTdwumYVqnexyPKd8UA0wlIPotcfKgcMbwVPuVQmKu5PnfkDjPw21wQ==\n-----END PUBLIC KEY-----\n",
+    "refresh_seconds": 600,
+    "url": "https://vms.chutes.ai/api/compute/trust-catalog"
+  },
+  "container_projects": [
+    "880712031203"
+  ],
+  "environment": "vms",
+  "kms_key": "projects/chutes-vms-vault/locations/us/keyRings/key-vault/cryptoKeys/master",
+  "launch_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEBS0iMYiKeT+OY+ipFhfLvCqvTkFt\nf1VmnmnfcCK0X6ptEuj6cyYJfwIt5gjD2j9KWLUAiKpInlD7mDkCG18sHQ==\n-----END PUBLIC KEY-----\n",
+  "listen_port": 8443,
+  "schema": "chutes.key-vault-config.v1",
+  "wip_provider": "projects/570932683983/locations/global/workloadIdentityPools/key-vault/providers/attestation"
+}
