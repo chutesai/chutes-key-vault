@@ -46,13 +46,9 @@ REQUESTER_REQUEST_SCHEMA = "chutes.chutefs-requester-request"
 # Bounds of the requester grammar; 16 is the most mounts a workload may declare.
 MAX_CAPABILITY_MOUNTS = 16
 MAX_READ_SUBJECTS = 4096
-# A GCP TDX instance in Chutes' own Google Cloud project ("Model A" in chutes-attest) has a
-# non-zero MROWNER, bound by an instance identity token the Chutes validator signs. A selector opts
-# a TDX workload_agent recipient in to that rule with ``measurements.gcp_tdx_owner`` =
-# {"identity_key_ids": [...]}: the launch key ids (sha256 of the key's SubjectPublicKeyInfo DER)
-# whose token may bind the TD's MROWNER. Default off. Both requests carry the token as
-# ``model_a_identity``, absent (never null) when the recipient holds none, so a request without one
-# keeps its exact wire form and an authority without this rule refuses one that has it.
+# GCP TDX in Chutes' own project ("Model A" in chutes-attest) has a non-zero MROWNER. A selector's
+# ``measurements.gcp_tdx_owner`` names the launch key ids whose identity token may bind it; requests
+# carry the token as ``model_a_identity``, absent (never null) without one.
 GCP_TDX_OWNER = "gcp_tdx_owner"
 MAX_GCP_TDX_IDENTITY_KEY_IDS = 8
 MAX_MODEL_A_IDENTITY_BYTES = 8192

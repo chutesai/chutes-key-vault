@@ -36,7 +36,7 @@ def test_the_file_is_the_generators_output():
 
 
 def test_phrase_to_approval_key(vectors):
-    from sek8s_common import owner_phrase
+    from chutes_guest_common import owner_phrase
 
     phrase = vectors["phrase"]
     entropy = owner_phrase.parse(phrase["words"])

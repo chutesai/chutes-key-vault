@@ -14,9 +14,11 @@ RUN python -m pip install --no-deps --require-hashes --no-compile --only-binary=
  && rm -rf /opt/kv/site/bin
 COPY src/chutes-key-vault/chutes_key_vault /opt/kv/app/chutes_key_vault
 COPY src/chutes-attest/chutes_attest /opt/kv/app/chutes_attest
-COPY src/sek8s-common/sek8s_common/__init__.py src/sek8s-common/sek8s_common/custody_crypto.py \
-     src/sek8s-common/sek8s_common/custody_contracts.py src/sek8s-common/sek8s_common/report_data_tags.py \
-     /opt/kv/app/sek8s_common/
+COPY src/chutes-guest-common/chutes_guest_common/__init__.py \
+     src/chutes-guest-common/chutes_guest_common/custody_crypto.py \
+     src/chutes-guest-common/chutes_guest_common/custody_contracts.py \
+     src/chutes-guest-common/chutes_guest_common/report_data_tags.py \
+     /opt/kv/app/chutes_guest_common/
 COPY images/key-vault/config/${VAULT_ENV}.json /opt/kv/etc/config.json
 RUN find /opt/kv -name __pycache__ -prune -exec rm -rf {} + \
  && chmod -R u=rwX,go=rX /opt/kv \

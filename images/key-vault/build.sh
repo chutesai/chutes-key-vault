@@ -83,7 +83,7 @@ work=$(mktemp -d "${TMPDIR:-/var/tmp}/kv-build.XXXXXX")
 trap 'rm -rf "$work"' EXIT
 mkdir -p "$work/ctx"
 git -C "$repo" archive --format=tar "$commit" images/key-vault src/chutes-key-vault \
-  src/chutes-attest/chutes_attest src/sek8s-common/sek8s_common | tar -x -C "$work/ctx"
+  src/chutes-attest/chutes_attest src/chutes-guest-common/chutes_guest_common | tar -x -C "$work/ctx"
 if [ -n "$config_file" ]; then
   install -m 0644 "$config_file" "$work/ctx/$config_rel"
 fi

@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-for name in ("chutes-key-vault", "chutes-attest", "sek8s-common"):
+for name in ("chutes-key-vault", "chutes-attest", "chutes-guest-common"):
     path = str(REPO / "src" / name)
     if path not in sys.path:
         sys.path.insert(0, path)
@@ -26,7 +26,7 @@ from chutes_key_vault import approval as approval_mod  # noqa: E402
 from chutes_key_vault import crypto  # noqa: E402
 from cryptography.hazmat.primitives import serialization  # noqa: E402
 from cryptography.hazmat.primitives.asymmetric import ec, ed25519  # noqa: E402
-from sek8s_common import owner_phrase  # noqa: E402
+from chutes_guest_common import owner_phrase  # noqa: E402
 
 OUT = Path(__file__).with_name("volume_approval_vectors.json")
 SCHEMA = "chutes-volume-approval-vectors/v1"

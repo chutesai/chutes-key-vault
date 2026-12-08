@@ -16,7 +16,7 @@ from cryptography.hazmat.primitives import serialization
 from cryptography.hazmat.primitives.asymmetric import ec, ed25519
 
 _SRC = Path(__file__).resolve().parents[3] / "src"
-for _name in ("chutes-key-vault", "chutes-attest", "sek8s-common"):
+for _name in ("chutes-key-vault", "chutes-attest", "chutes-guest-common"):
     _path = str(_SRC / _name)
     if _path not in sys.path:
         sys.path.insert(0, _path)
@@ -251,7 +251,7 @@ def open_context(
 
 
 def release_claim(launch_private, context: dict, owner: str, *, now=None, **overrides):
-    from sek8s_common.custody_crypto import canonical_sha256
+    from chutes_guest_common.custody_crypto import canonical_sha256
 
     now = int(time.time()) if now is None else now
     payload = {

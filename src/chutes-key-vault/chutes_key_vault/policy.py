@@ -222,12 +222,12 @@ class ReleaseService:
         return document
 
     async def release(self, body, *, now: Optional[float] = None) -> dict:
-        from sek8s_common.custody_crypto import (
+        from chutes_guest_common.custody_crypto import (
             canonical_sha256,
             seal_envelope,
             sign_document,
         )
-        from sek8s_common.report_data_tags import report_data_nonce
+        from chutes_guest_common.report_data_tags import report_data_nonce
 
         if not isinstance(body, dict) or set(body) != REQUEST_KEYS:
             raise Refused(

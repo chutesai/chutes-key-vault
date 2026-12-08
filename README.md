@@ -158,7 +158,7 @@ check.
 | `src/chutes-key-vault/chutes_key_vault` | The service |
 | `images/key-vault` | `Dockerfile`, `build.sh`, the hashed wheel lock and the site configuration |
 | `src/chutes-attest/chutes_attest` | chutes-attest, the verifier the service uses, pinned by `sources.lock.json` |
-| `src/sek8s-common/sek8s_common` | The custody wire format, the report-data tags and the recovery phrase format, which the guest uses too |
+| `src/chutes-guest-common/chutes_guest_common` | The custody wire format, the report-data tags and the recovery phrase format, which the guest uses too |
 | `tests` | Unit tests, the approval vectors and their generator |
 
 ## Licence

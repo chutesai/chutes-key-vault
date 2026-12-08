@@ -354,7 +354,7 @@ def _code(run, *args, **kwargs):
 def test_release_needs_a_current_approval_of_this_image_and_key(
     release, helpers, approval_key, keys
 ):
-    from sek8s_common.custody_crypto import canonical_sha256
+    from chutes_guest_common.custody_crypto import canonical_sha256
 
     service, blob, run, calls = release
     line = helpers.ssh_line()
@@ -422,7 +422,7 @@ def test_wait_codes():
 def test_the_guest_refuses_an_altered_approval_or_another_image(
     release, helpers, approval_key, keys
 ):
-    from sek8s_common.custody_crypto import canonical_sha256
+    from chutes_guest_common.custody_crypto import canonical_sha256
 
     service, blob, run, calls = release
     line = helpers.ssh_line()

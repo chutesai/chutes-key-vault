@@ -52,9 +52,9 @@ def open_release(
     image_digest,
     ssh_key_sha256,
 ) -> Released:
-    from sek8s_common.custody_crypto import canonical_sha256
-    from sek8s_common.custody_crypto import key_id as der_key_id
-    from sek8s_common.custody_crypto import open_envelope, verify_document
+    from chutes_guest_common.custody_crypto import canonical_sha256
+    from chutes_guest_common.custody_crypto import key_id as der_key_id
+    from chutes_guest_common.custody_crypto import open_envelope, verify_document
 
     if not isinstance(answer, dict) or not ANSWER_KEYS <= set(answer):
         raise ReleaseRejected("the answer is not a release")
