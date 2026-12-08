@@ -4,13 +4,14 @@ Before it opens anything, ``open_release`` checks:
 
 1. the service signature under the pinned service key (raw Ed25519, base64url, the key in the
    guest's measured config) over exactly ``{envelope_sha256, context_sha256, volume_id, kid,
-   approval_sha256}`` for this open context, this volume and the envelope it came with;
+   approval_sha256}`` for this open context, this volume and the envelope it came with, plus
+   ``approval_key`` when the open context is version 2 (``approval_key`` given: the context's);
 2. that sha256 of the canonical ``approval.document`` is the signed ``approval_sha256``;
 3. that the approval names this volume, lists the image digest the guest asserted, and, when the
    guest has an owner SSH key installed (``ssh_key_sha256`` not None), lists that key.
 
-It then opens the envelope with the per-open X25519 private key and returns ``Released``: K and
-the approval document. The caller pins the approved SSH keys with ``ssh_key_pins`` before it opens
+It then opens the envelope with the per-open X25519 private key and returns ``Released``: K, the
+approval document and the approval key the release names (None for a version 1 context). The caller pins the approved SSH keys with ``ssh_key_pins`` before it opens
 the volume, and derives the passphrase with ``crypto.passphrase``.
 """
 
@@ -18,6 +19,7 @@ from __future__ import annotations
 
 import hashlib
 from dataclasses import dataclass
+from typing import Optional
 
 from chutes_key_vault import approval as approval_mod
 from chutes_key_vault import crypto
@@ -35,6 +37,7 @@ class Released:
     volume_key: bytes
     approval: dict  # the verified approval document
     approval_sha256: str
+    approval_key: Optional[str] = None
 
     @property
     def ssh_key_pins(self) -> list:
@@ -51,6 +54,7 @@ def open_release(
     volume_id,
     image_digest,
     ssh_key_sha256,
+    approval_key: Optional[str] = None,
 ) -> Released:
     from chutes_guest_common.custody_crypto import canonical_sha256
     from chutes_guest_common.custody_crypto import key_id as der_key_id
@@ -77,13 +81,16 @@ def open_release(
     except (TypeError, ValueError) as exc:
         raise ReleaseRejected("the approval is not canonical JSON") from exc
     kid = hashlib.sha256(raw_public).hexdigest()[:16]
-    if signed != {
+    expected = {
         "envelope_sha256": canonical_sha256(answer["envelope"]),
         "context_sha256": context_sha256,
         "volume_id": volume_id,
         "kid": kid,
         "approval_sha256": approval_digest,
-    }:
+    }
+    if approval_key is not None:
+        expected["approval_key"] = approval_key
+    if signed != expected:
         raise ReleaseRejected(
             "the signed release is for another open, volume, envelope or approval"
         )
@@ -115,5 +122,8 @@ def open_release(
     if len(volume_key) != crypto.VOLUME_KEY_BYTES:
         raise ReleaseRejected("the envelope does not hold a volume key")
     return Released(
-        volume_key=bytes(volume_key), approval=document, approval_sha256=approval_digest
+        volume_key=bytes(volume_key),
+        approval=document,
+        approval_sha256=approval_digest,
+        approval_key=approval_key,
     )

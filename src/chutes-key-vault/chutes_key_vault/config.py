@@ -17,6 +17,8 @@ from cryptography.hazmat.primitives import serialization
 from cryptography.hazmat.primitives.asymmetric import ec
 
 CONFIG_SCHEMA = "chutes.key-vault-config.v1"
+# The accepted trust catalogs' records in the backup bucket (``store.py``).
+CATALOG_PREFIX = "catalogs/"
 DEFAULT_PATH = "/etc/chutes-key-vault/config.json"
 CONFIG_KEYS = frozenset(
     {
@@ -144,11 +146,12 @@ def parse(document: dict) -> VaultConfig:
     if (
         not isinstance(prefix, str)
         or not _PREFIX.fullmatch(prefix)
-        or document["backup_object"].startswith(prefix)
+        or prefix == CATALOG_PREFIX
+        or document["backup_object"].startswith((prefix, CATALOG_PREFIX))
     ):
         raise ValueError(
             "config: approval_prefix is one lower-case path segment and a slash, "
-            "apart from the backup object"
+            "apart from the backup object and the catalog records"
         )
     return VaultConfig(
         environment=document["environment"],

@@ -48,7 +48,9 @@ The build is reproducible: two builders that build the same commit get the same 
 - **Identity.** The digest depends on the bytes copied into `/opt/kv`, on the final stage's
   instruction text (BuildKit records it in the image history), on the baked configuration and on
   `SOURCE_DATE_EPOCH`. A later commit that leaves these inputs unchanged rebuilds an earlier release
-  with `--epoch <that release's commit time>`.
+  with `--epoch <that release's commit time>`. CI builds every commit, including a pull request's
+  merge commit, with the `SOURCE_DATE_EPOCH` that `README.md` publishes and requires the digest
+  `README.md` publishes.
 - **Output.** `OUT_DIR/image.tar` (an OCI archive), `OUT_DIR/digest` and `OUT_DIR/build.json` (commit,
   epoch, environment, configuration sha256, digest, BuildKit image, builder host).
 

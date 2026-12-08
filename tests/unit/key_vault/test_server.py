@@ -3,12 +3,16 @@
 from __future__ import annotations
 
 import json
+import socket
 import threading
+import time
 import urllib.error
 import urllib.request
 from http.server import ThreadingHTTPServer
 
 import pytest
+from chutes_key_vault import approval as approval_mod
+from chutes_key_vault import claim as claim_mod
 from chutes_key_vault import config as config_mod
 from chutes_key_vault import crypto, server
 from chutes_key_vault.catalog import CatalogStore
@@ -74,7 +78,9 @@ def test_config_parses_and_refuses(publisher, launch_key, tmp_path, monkeypatch)
         dict(document, approval_prefix="approvals"),
         dict(document, approval_prefix="a/b/"),
         dict(document, approval_prefix="master/"),
+        dict(document, approval_prefix="catalogs/"),
         dict(document, approval_prefix=None),
+        dict(document, backup_object="catalogs/master"),
     ]
     for bad in bad_cases:
         with pytest.raises(ValueError):
@@ -104,7 +110,9 @@ def running(keys, launch_key, publisher, helpers, approval_store):
     httpd.shutdown()
 
 
-def _call(base, path, body=None, raw=None):
+def _call(base, path, body=None, raw=None, *, sign=None, authorization=None):
+    """A request to the server; ``sign`` (the launch private key) adds the validator's request
+    claim for this route and body."""
     data = (
         raw
         if raw is not None
@@ -114,6 +122,10 @@ def _call(base, path, body=None, raw=None):
         base + path, data=data, method="POST" if data is not None else "GET"
     )
     request.add_header("Content-Type", "application/json")
+    if sign is not None:
+        authorization = "Bearer " + claim_mod.sign_request(sign, path, body)
+    if authorization is not None:
+        request.add_header("Authorization", authorization)
     try:
         with urllib.request.urlopen(request, timeout=10) as response:
             return response.status, json.loads(response.read())
@@ -138,10 +150,8 @@ def test_not_ready_until_the_master_key_is_restored(running, keys):
 
 
 def test_wrap_returns_only_a_blob_and_a_signed_receipt(
-    running, keys, approval_key, helpers
+    running, keys, approval_key, helpers, launch_key
 ):
-    from chutes_key_vault import approval as approval_mod
-
     state, base, _ = running
     state.ready(keys, "genesis")
     ak = helpers.approval_b64(approval_key)
@@ -149,6 +159,7 @@ def test_wrap_returns_only_a_blob_and_a_signed_receipt(
         base,
         "/v1/wrap",
         {"volume_id": "vol-1", "owner_id": "user-1", "approval_key": ak},
+        sign=launch_key,
     )
     assert status == 200 and set(answer) == {"kid", "blob", "receipt"}
     assert answer["kid"] == keys.kid
@@ -171,29 +182,158 @@ def test_wrap_returns_only_a_blob_and_a_signed_receipt(
         "approval_key": ak,
         "kid": keys.kid,
     }
-    assert _call(base, "/v1/wrap", {"volume_id": "vol-1"})[0] == 400
-    assert _call(base, "/v1/wrap", {"volume_id": "vol-1", "owner_id": "u"})[0] == 400
+    assert _call(base, "/v1/wrap", {"volume_id": "vol-1"}, sign=launch_key)[0] == 400
+    body = {"volume_id": "vol-1", "owner_id": "u"}
+    assert _call(base, "/v1/wrap", body, sign=launch_key)[0] == 400
     bad = {"volume_id": "bad id", "owner_id": "u", "approval_key": ak}
-    assert _call(base, "/v1/wrap", bad)[0] == 400
+    assert _call(base, "/v1/wrap", bad, sign=launch_key)[0] == 400
     status, refusal = _call(
-        base, "/v1/wrap", {"volume_id": "v", "owner_id": "u", "approval_key": "x"}
+        base,
+        "/v1/wrap",
+        {"volume_id": "v", "owner_id": "u", "approval_key": "x"},
+        sign=launch_key,
     )
     assert (status, refusal["code"]) == (400, "request_invalid")
+    other = {"volume_id": "vol-1", "owner_id": "user-2", "approval_key": ak}
+    status, refusal = _call(base, "/v1/wrap", other, sign=launch_key)
+    assert (status, refusal["code"]) == (409, "volume_bound")
 
 
-def test_approve_route_records_and_refuses(running, keys, approval_key, helpers):
+def test_approve_route_records_and_refuses(
+    running, keys, approval_key, helpers, launch_key
+):
     state, base, _ = running
     state.ready(keys, "restored")
     blob = crypto.wrap(keys, "vol-1", "user-1", helpers.approval_b64(approval_key))
     approval = helpers.signed_approval(approval_key, "vol-1", "user-1")
-    status, answer = _call(base, "/v1/approve", {"blob": blob, "approval": approval})
+    body = {"blob": blob, "approval": approval}
+    status, answer = _call(base, "/v1/approve", body, sign=launch_key)
     assert status == 200 and answer["sequence"] == 1
-    assert state.store.read("vol-1", 1) == answer["approval_sha256"]
+    assert state.store.read("vol-1", 1) == approval_mod.record_sha256(
+        approval["document"], helpers.approval_b64(approval_key)
+    )
     gap = helpers.signed_approval(approval_key, "vol-1", "user-1", sequence=3)
-    status, refusal = _call(base, "/v1/approve", {"blob": blob, "approval": gap})
+    body = {"blob": blob, "approval": gap}
+    status, refusal = _call(base, "/v1/approve", body, sign=launch_key)
     assert (status, refusal["code"]) == (409, "approval_sequence_gap")
-    status, refusal = _call(base, "/v1/approve", {"blob": blob})
+    status, refusal = _call(base, "/v1/approve", {"blob": blob}, sign=launch_key)
     assert (status, refusal["code"]) == (400, "request_invalid")
+
+
+def test_wrap_and_approve_need_the_validators_request_claim(
+    running, keys, approval_key, helpers, launch_key
+):
+    """Only the holder of the baked launch key (the validator) wraps or approves."""
+    from cryptography.hazmat.primitives.asymmetric import ec
+
+    state, base, _ = running
+    state.ready(keys, "restored")
+    ak = helpers.approval_b64(approval_key)
+    wrap = {"volume_id": "vol-9", "owner_id": "user-1", "approval_key": ak}
+    stranger = ec.generate_private_key(ec.SECP256R1())
+    for kwargs in (
+        {},
+        {"authorization": "Bearer"},
+        {"authorization": "Basic abc"},
+        {"sign": stranger},
+        {
+            "authorization": "Bearer "
+            + claim_mod.sign_request(launch_key, "/v1/wrap", dict(wrap, owner_id="x"))
+        },
+        {
+            "authorization": "Bearer "
+            + claim_mod.sign_request(launch_key, "/v1/approve", wrap)
+        },
+    ):
+        status, refusal = _call(base, "/v1/wrap", wrap, **kwargs)
+        assert (status, refusal["code"]) == (401, "request_unauthenticated"), kwargs
+    assert state.store.read_binding("vol-9") is None
+    blob = crypto.wrap(keys, "vol-9", "user-1", ak)
+    approve = {"blob": blob, "approval": helpers.signed_approval(approval_key, "vol-9", "user-1")}
+    status, refusal = _call(base, "/v1/approve", approve)
+    assert (status, refusal["code"]) == (401, "request_unauthenticated")
+    assert state.store.highest("vol-9") == 0
+    assert _call(base, "/v1/wrap", wrap, sign=launch_key)[0] == 200
+    assert _call(base, "/v1/approve", approve, sign=launch_key)[0] == 200
+
+
+def _serve(state, **kwargs):
+    deadline = kwargs.pop("deadline", server.READ_DEADLINE)
+    httpd = server.BoundedServer(
+        ("127.0.0.1", 0), server.make_handler(state, deadline=deadline), **kwargs
+    )
+    threading.Thread(target=httpd.serve_forever, daemon=True).start()
+    return httpd
+
+
+def _closed_within(sock, seconds) -> bool:
+    """Whether the server closes ``sock`` within ``seconds`` (reads until EOF or a reset)."""
+    sock.settimeout(seconds)
+    try:
+        while sock.recv(4096):
+            pass
+    except (ConnectionResetError, BrokenPipeError):
+        pass
+    except socket.timeout:
+        return False
+    return True
+
+
+def test_a_request_that_does_not_arrive_in_time_is_cut_off(running):
+    """A request trickling in (or left incomplete) is closed at the read deadline."""
+    state, _, _ = running
+    httpd = _serve(state, deadline=0.5)
+    try:
+        port = httpd.server_address[1]
+        slow = socket.create_connection(("127.0.0.1", port))
+        slow.sendall(b"POST /v1/catalog HTTP/1.0\r\nContent-Length: 100\r\n")
+        started = time.monotonic()
+        assert _closed_within(slow, 5)
+        assert time.monotonic() - started < 4
+        slow.close()
+        partial = socket.create_connection(("127.0.0.1", port))
+        partial.sendall(b"POST /v1/catalog HTTP/1.0\r\nContent-Length: 100\r\n\r\n{")
+        assert _closed_within(partial, 5)
+        partial.close()
+        # A complete request is answered.
+        status, _ = _call(f"http://127.0.0.1:{port}", "/healthz")
+        assert status == 503
+    finally:
+        httpd.shutdown()
+        httpd.server_close()
+
+
+def test_connections_beyond_the_bound_are_refused_at_once(running):
+    """At most ``max_connections`` handlers; another connection gets 503 ``busy``."""
+    state, _, _ = running
+    httpd = _serve(state, max_connections=1, deadline=5)
+    try:
+        port = httpd.server_address[1]
+        holder = socket.create_connection(("127.0.0.1", port))
+        holder.sendall(b"GET /healthz HTTP/1.0\r\n")  # never finishes its headers
+        time.sleep(0.3)
+        second = socket.create_connection(("127.0.0.1", port))
+        second.settimeout(5)
+        answer = b""
+        while chunk := second.recv(4096):
+            answer += chunk
+        second.close()
+        assert answer.startswith(b"HTTP/1.0 503")
+        assert json.loads(answer.split(b"\r\n\r\n", 1)[1])["code"] == "busy"
+        holder.close()
+        deadline = time.time() + 5
+        while time.time() < deadline:
+            try:
+                if "ready" in _call(f"http://127.0.0.1:{port}", "/healthz")[1]:
+                    break  # served (not the busy answer)
+            except (urllib.error.URLError, ConnectionError, json.JSONDecodeError):
+                pass
+            time.sleep(0.05)
+        else:
+            raise AssertionError("the slot was not released")
+    finally:
+        httpd.shutdown()
+        httpd.server_close()
 
 
 def test_attestation_binds_the_caller_nonce_and_the_service_key(running, keys):
@@ -233,7 +373,8 @@ def test_catalog_push_and_release_route(
     body["approval"] = approval
     status, refusal = _call(base, "/v1/release", body)
     assert (status, refusal["code"]) == (409, "approval_not_current")
-    assert _call(base, "/v1/approve", {"blob": blob, "approval": approval})[0] == 200
+    approve = {"blob": blob, "approval": approval}
+    assert _call(base, "/v1/approve", approve, sign=launch_key)[0] == 200
     status, refusal = _call(base, "/v1/release", body)
     assert (status, refusal["code"]) == (409, "evidence_invalid")
     assert _call(base, "/v1/release", raw=b"{not json")[0] == 400

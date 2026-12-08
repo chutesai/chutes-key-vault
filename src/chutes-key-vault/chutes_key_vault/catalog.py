@@ -10,11 +10,18 @@ and its ``issued_at`` is never older than the one held. Once the held envelope h
 release is refused. Envelopes arrive by pull (the baked URL, every ``refresh_seconds``) or by push
 (``POST /v1/catalog``); a push passes the same checks, so it cannot replace a newer catalog or one
 signed by anyone but the publisher.
+
+The newest catalog survives a restart: before a catalog newer than every recorded one is used, its
+``issued_at`` and the sha256 of its signed payload are written once as ``catalogs/<issued_at>``
+(``store.py``). A replica loads the highest record as its floor before it accepts any catalog, and
+releases nothing until it has, so a restarted replica never takes an older catalog than the newest
+one any replica accepted, and never another catalog with that ``issued_at``.
 """
 
 from __future__ import annotations
 
 import base64
+import hashlib
 import json
 import threading
 import time
@@ -167,18 +174,67 @@ class CatalogUnavailable(RuntimeError):
 
 
 class CatalogStore:
-    def __init__(self, cfg, *, clock=time.time):
+    def __init__(self, cfg, *, records=None, clock=time.time):
         self._cfg = cfg
         self._clock = clock
+        self._records = records
         self._lock = threading.Lock()
-        self._envelope: Optional[dict] = None
+        self._digest: Optional[str] = None
         self._catalog: Optional[dict] = None
         self._entries: list[ReleaseEntry] = []
+        # The newest recorded catalog (issued_at, payload sha256); loaded before anything is
+        # accepted. Without a record store (tests) there is nothing to load.
+        self._floor_loaded = records is None
+        self._floor: Optional[tuple] = None
         self.last_error: Optional[str] = None
 
+    def load_floor(self) -> None:
+        """Read the highest catalog record (``ApprovalStoreUnavailable`` when the store does not
+        answer); until this succeeds no catalog is accepted and no release is admitted."""
+        if self._records is None:
+            return
+        floor = self._records.catalog_floor()
+        with self._lock:
+            if self._floor is None or (floor is not None and floor[0] > self._floor[0]):
+                self._floor = floor
+            self._floor_loaded = True
+
+    def _against_held(self, catalog: dict, digest: str) -> bool:
+        """Under the lock: whether ``catalog`` replaces the held one (False: it is the held one);
+        ``ValueError`` when it is older, or another catalog of the same ``issued_at``."""
+        floor = self._floor
+        if floor is not None:
+            if catalog["issued_at"] < floor[0]:
+                raise ValueError("an older catalog than the newest one accepted")
+            if catalog["issued_at"] == floor[0] and digest != floor[1]:
+                raise ValueError("another catalog with the issued_at of the newest one accepted")
+        if self._catalog is not None:
+            if catalog["issued_at"] < self._catalog["issued_at"]:
+                raise ValueError("an older catalog than the one held")
+            if catalog["issued_at"] == self._catalog["issued_at"]:
+                if digest == self._digest:
+                    return False
+                raise ValueError("another catalog with the held issued_at")
+        return True
+
+    def _record(self, issued_at, digest: str) -> None:
+        """Write the catalog's record once (``CatalogUnavailable`` when the store does not
+        answer); ``ValueError`` when another catalog of this ``issued_at`` was recorded."""
+        from chutes_key_vault.store import ApprovalStoreUnavailable
+
+        try:
+            if not self._records.create_catalog(issued_at, digest):
+                recorded = self._records.read_catalog(issued_at)
+                if recorded != digest:
+                    raise ValueError("another catalog with this issued_at was accepted")
+        except ApprovalStoreUnavailable as exc:
+            raise CatalogUnavailable(f"the catalog record was not written: {exc}") from exc
+
     def offer(self, envelope) -> bool:
-        """Verify ``envelope`` and keep it if it is at least as new as the one held; raises
-        ``ValueError`` when it does not verify or is older. True when it replaced the held one.
+        """Verify ``envelope`` and keep it if it is at least as new as the one held and the
+        newest one recorded; raises ``ValueError`` when it does not verify or is older, and
+        ``CatalogUnavailable`` before the floor is loaded or when its record cannot be written.
+        True when it replaced the held one.
         """
         catalog = verified_catalog(
             envelope,
@@ -187,26 +243,32 @@ class CatalogStore:
             public_key=self._cfg.publisher_pem,
             now=self._clock(),
         )
+        digest = hashlib.sha256(_decode(envelope["payload"])).hexdigest()
         with self._lock:
-            if (
-                self._catalog is not None
-                and catalog["issued_at"] < self._catalog["issued_at"]
-            ):
-                raise ValueError("an older catalog than the one held")
-            if (
-                self._catalog is not None
-                and catalog["issued_at"] == self._catalog["issued_at"]
-            ):
-                if envelope == self._envelope:
-                    return False
-                raise ValueError("another catalog with the held issued_at")
-            self._envelope = dict(envelope)
+            if not self._floor_loaded:
+                raise CatalogUnavailable("the catalog floor is not loaded yet")
+            if not self._against_held(catalog, digest):
+                return False
+            floor = self._floor
+        if self._records is not None and (
+            floor is None or catalog["issued_at"] > floor[0]
+        ):
+            self._record(catalog["issued_at"], digest)
+        with self._lock:
+            # Another offer may have taken a newer catalog while the record was written.
+            if not self._against_held(catalog, digest):
+                return False
+            self._digest = digest
             self._catalog = catalog
             self._entries = release_entries(catalog)
+            if self._floor is None or catalog["issued_at"] > self._floor[0]:
+                self._floor = (catalog["issued_at"], digest)
             return True
 
     def current(self) -> tuple[dict, list[ReleaseEntry]]:
         with self._lock:
+            if not self._floor_loaded:
+                raise CatalogUnavailable("the catalog floor is not loaded yet")
             if self._catalog is None:
                 raise CatalogUnavailable("no signed trust catalog is held")
             if (
@@ -219,14 +281,19 @@ class CatalogStore:
 
     def status(self) -> dict:
         with self._lock:
+            floor = {
+                "floor_loaded": self._floor_loaded,
+                "floor_issued_at": self._floor[0] if self._floor else None,
+            }
             if self._catalog is None:
-                return {"held": False, "last_error": self.last_error}
+                return {"held": False, "last_error": self.last_error, **floor}
             return {
                 "held": True,
                 "issued_at": self._catalog["issued_at"],
                 "expires_at": self._catalog["expires_at"],
                 "release_entries": [e.name for e in self._entries],
                 "last_error": self.last_error,
+                **floor,
             }
 
     def pull_once(self, timeout: float = 30) -> bool:
@@ -250,6 +317,14 @@ class CatalogStore:
             return False
 
     def run_puller(self, stop: threading.Event) -> None:
+        delay = 5
+        while not stop.is_set() and not self._floor_loaded:
+            try:
+                self.load_floor()
+            except Exception as exc:  # noqa: BLE001 - retried; the cause is shown on /healthz
+                self.last_error = f"floor: {type(exc).__name__}: {exc}"[:300]
+                stop.wait(delay)
+                delay = min(delay * 2, 60)
         while not stop.is_set():
             self.pull_once()
             stop.wait(self._cfg.refresh_seconds)

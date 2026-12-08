@@ -22,6 +22,14 @@ the custody format, whose signed bytes start with ``{``.
 ``approval_sha256`` is sha256 of the canonical approval document (the document only). The approval
 key derives from the owner's 24-word phrase: ``seed = HKDF-SHA256(IKM=E, salt="chutes-owner-key/v1",
 info="volume-approval/v1", L=32)``, the Ed25519 private key from that seed.
+
+The service's records (``store.py``) bind the signer:
+
+- **Volume binding**: ``binding_sha256`` = sha256 of canonical ``{schema:
+  "chutes-key-vault/volume-binding/v1", volume_id, owner_id, approval_key}``, written once by the
+  volume's first ``/v1/wrap``.
+- **Approval record**: ``record_sha256`` = sha256 of canonical ``{schema:
+  "chutes-key-vault/approval-record/v1", approval_sha256, approval_key}``.
 """
 
 from __future__ import annotations
@@ -38,6 +46,8 @@ from cryptography.hazmat.primitives.kdf.hkdf import HKDF
 APPROVAL_SCHEMA = "chutes-volume-approval/v1"
 CREATION_RECEIPT_SCHEMA = "chutes-key-vault/creation-receipt/v1"
 APPROVAL_RECEIPT_SCHEMA = "chutes-key-vault/approval-receipt/v1"
+BINDING_SCHEMA = "chutes-key-vault/volume-binding/v1"
+RECORD_SCHEMA = "chutes-key-vault/approval-record/v1"
 APPROVAL_KEYS = frozenset(
     {"schema", "volume_id", "owner_id", "sequence", "images", "ssh_keys", "issued_at"}
 )
@@ -127,6 +137,29 @@ def verify_object(
 
 def approval_sha256(document: dict) -> str:
     return crypto.canonical_sha256(document)
+
+
+def binding_sha256(volume_id: str, owner_id: str, approval_key: str) -> str:
+    """The volume binding record: the owner and approval key the volume was made for."""
+    return crypto.canonical_sha256(
+        {
+            "schema": BINDING_SCHEMA,
+            "volume_id": volume_id,
+            "owner_id": owner_id,
+            "approval_key": approval_key,
+        }
+    )
+
+
+def record_sha256(document: dict, approval_key: str) -> str:
+    """The approval record: the approval's hash and the key that signed it."""
+    return crypto.canonical_sha256(
+        {
+            "schema": RECORD_SCHEMA,
+            "approval_sha256": approval_sha256(document),
+            "approval_key": approval_key,
+        }
+    )
 
 
 def ssh_key_sha256(line: str) -> str:
