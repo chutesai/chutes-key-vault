@@ -22,8 +22,8 @@ REPORT_DATA_TAG_VERSION = 1
 TAG_LABEL_GRAMMAR = "chutes-report-data/{protocol}-v1"
 TAG_GRAMMAR = "chutes-report-data/{protocol}-v1\0"
 
-# Every protocol that derives a report_data slot. All tag bytes are fixed now, including the
-# reserved ones, so no two protocols can share a slot.
+# Every protocol that derives a report_data slot; all tag bytes, reserved ones included, are
+# fixed so no two protocols share a slot.
 PROTOCOLS = (
     "public-quote",  # guest network-reachable quote routes (/tdx/quote, /snp/report, /vtpm/quote)
     "runtime-cpu",  # CPU runtime re-attestation (agent -> API)

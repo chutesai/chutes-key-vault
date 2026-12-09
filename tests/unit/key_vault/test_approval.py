@@ -173,8 +173,8 @@ def test_approve_records_sequences_and_answers_a_receipt(
     assert caught.value.code == "approval_sequence_gap"
     second = _approval(helpers, approval_key, sequence=2, images=(helpers.OTHER_IMAGE,))
     assert service.approve({"blob": blob, "approval": second})["sequence"] == 2
-    assert service.store.read(VOLUME, 2) == approval_mod.approval_sha256(
-        second["document"]
+    assert service.store.read(VOLUME, 2) == approval_mod.record_sha256(
+        second["document"], helpers.approval_b64(approval_key)
     )
 
 
@@ -232,7 +232,7 @@ def test_approve_refuses_a_malformed_approval(vault, helpers, approval_key, inde
     with pytest.raises(Refused) as caught:
         service.approve({"blob": blob, "approval": signed})
     assert caught.value.code == "approval_invalid", name
-    assert not service.store.objects
+    assert service.store.highest(VOLUME) == 0
 
 
 def test_approve_refuses_a_bad_signature(vault, helpers, approval_key):
@@ -302,8 +302,10 @@ def test_a_create_race_has_one_winner_and_the_loser_sees_a_replay(
 ):
     service, blob, _ = vault
     first = _approval(helpers, approval_key)
-    digest = approval_mod.approval_sha256(first["document"])
-    service.store.replace_live(VOLUME, 1, digest.encode())  # the other replica won
+    record = approval_mod.record_sha256(
+        first["document"], helpers.approval_b64(approval_key)
+    )
+    service.store.replace_live(VOLUME, 1, record.encode())  # the other replica won
     assert service.approve({"blob": blob, "approval": first})["sequence"] == 1
 
 
@@ -354,7 +356,7 @@ def _code(run, *args, **kwargs):
 def test_release_needs_a_current_approval_of_this_image_and_key(
     release, helpers, approval_key, keys
 ):
-    from sek8s_common.custody_crypto import canonical_sha256
+    from chutes_guest_common.custody_crypto import canonical_sha256
 
     service, blob, run, calls = release
     line = helpers.ssh_line()
@@ -422,7 +424,7 @@ def test_wait_codes():
 def test_the_guest_refuses_an_altered_approval_or_another_image(
     release, helpers, approval_key, keys
 ):
-    from sek8s_common.custody_crypto import canonical_sha256
+    from chutes_guest_common.custody_crypto import canonical_sha256
 
     service, blob, run, calls = release
     line = helpers.ssh_line()
@@ -481,8 +483,8 @@ def test_a_deleted_or_replaced_live_record_rolls_nothing_back(
     assert run(second, image=helpers.OTHER_IMAGE)[0]
     # Replacing the live record of sequence 1 with another hash changes nothing either.
     service.store.replace_live(VOLUME, 1, b"0" * 64)
-    assert service.store.read(VOLUME, 1) == approval_mod.approval_sha256(
-        first["document"]
+    assert service.store.read(VOLUME, 1) == approval_mod.record_sha256(
+        first["document"], helpers.approval_b64(approval_key)
     )
     # A gap is judged on every version, too.
     third = _approval(helpers, approval_key, sequence=3, images=(helpers.IMAGE,))
@@ -548,6 +550,39 @@ def test_gcs_store_reads_every_version(monkeypatch):
     assert "ifGenerationMatch=0" in post[1] and "approvals%2Fvol%3A1%2F3" in post[1]
     assert post[2] == other.encode()
     assert any("versions=true" in c[1] for c in calls)
+
+
+def test_gcs_store_bindings_and_catalog_records(monkeypatch):
+    binding, other = "ab" * 32, "cd" * 32
+    versions = {
+        "approvals/vol:1/binding": ([4, 6], True),
+        "approvals/vol:1/2": ([1], True),
+        "catalogs/100": ([1], True),
+        "catalogs/2000": ([2], True),
+        "catalogs/0300": ([1], True),
+        "catalogs/1e4": ([1], True),
+        "catalogs/junk": ([1], True),
+    }
+    bodies = {
+        ("approvals/vol:1/binding", 4): binding.encode(),
+        ("approvals/vol:1/binding", 6): other.encode(),
+        ("catalogs/2000", 2): other.encode(),
+    }
+    calls = _gcs(monkeypatch, versions, bodies)
+    store = GcsApprovalStore("bucket-1", "approvals/", lambda: "token")
+    assert store.read_binding("vol:1") == binding  # the first generation
+    assert store.read_binding("vol:2") is None
+    assert store.highest("vol:1") == 2  # the binding is no sequence
+    assert store.create_binding("vol:2", binding) is True
+    assert store.create_binding("vol:2", other) is False
+    assert store.read_binding("vol:2") == binding
+    assert store.catalog_floor() == (2000, other)
+    assert store.create_catalog(2001, binding) is True
+    assert store.read_catalog(2001) == binding
+    assert store.catalog_floor() == (2001, binding)
+    posts = [c[1] for c in calls if c[0] == "POST"]
+    assert any("approvals%2Fvol%3A2%2Fbinding" in url for url in posts)
+    assert any("catalogs%2F2001" in url for url in posts)
 
 
 def test_gcs_store_outages_are_unavailable(monkeypatch):

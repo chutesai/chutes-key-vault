@@ -74,7 +74,7 @@ def setup(
 
 
 def _open(answer, keys, recipient, context, **overrides):
-    from sek8s_common.custody_crypto import canonical_sha256
+    from chutes_guest_common.custody_crypto import canonical_sha256
 
     arguments = dict(
         recipient_private_key=recipient,
@@ -90,8 +90,8 @@ def _open(answer, keys, recipient, context, **overrides):
 
 @pytest.mark.asyncio
 async def test_release_seals_k_to_the_recipient_and_signs(setup, keys):
-    from sek8s_common.custody_crypto import canonical_sha256
-    from sek8s_common.report_data_tags import report_data_nonce
+    from chutes_guest_common.custody_crypto import canonical_sha256
+    from chutes_guest_common.report_data_tags import report_data_nonce
 
     service, body, context, recipient, blob, calls = setup
     answer = await service.release(body())

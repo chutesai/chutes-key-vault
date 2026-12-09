@@ -33,8 +33,21 @@ The service works with Chutes components outside this repository:
   claim names the same volume, machine and job; and the owner's latest approval lists the container
   image and SSH key the guest reports. The key is sealed to a key that exists only inside that
   guest, and the answer is signed by the service key.
-- Approvals are numbered and written once. Only the latest approval releases a key; deleting or
-  replacing a stored approval does not bring an earlier one back.
+- Each volume is bound, once, to the owner and approval key it was made for. The service refuses
+  a second volume key for the volume under another approval key, and approves or releases only
+  through the volume's own key blob, so only approvals signed with the owner's approval key open
+  it. For an open whose context asks for it (version 2), the signed release names that approval
+  key, so the guest states it and the owner's client compares it with the creation receipt.
+- Approvals are numbered and written once, each recorded with the key that signed it. Only the
+  latest approval releases a key; deleting or replacing a stored approval does not bring an
+  earlier one back.
+- The trust catalog never goes back: each newer catalog the service accepts is recorded once
+  before it is used, and a restarted replica loads the newest record before it releases anything.
+- On AMD SEV-SNP on Google Cloud, the SEV-SNP report measures Google's firmware; the guest image is
+  identified by the PCRs of Google's virtual TPM, whose quote the service verifies.
+
+Only the validator can create volume keys and record approvals: those requests carry a claim
+signed with the validator's launch key, which the service's configuration names.
 
 The service does not:
 
@@ -50,10 +63,10 @@ The service does not:
 
 | | |
 |---|---|
-| Version | 0.1.1, tag `v0.1.1` |
-| Source commit | The commit tagged `v0.1.1`, which holds this file |
-| Image digest | `sha256:d40290a0138ede7fbe52673f0fc7e2c993937a69728b907d3dcda73a9322f008` |
-| `SOURCE_DATE_EPOCH` | The commit time, 1795556700 |
+| Version | 0.2.0, tag `v0.2.0` |
+| Source commit | The commit tagged `v0.2.0`, which holds this file |
+| Image digest | `sha256:996f722d7ed684bd7b79de7ba57de062f6404e0cb61c33af68feec95b666111c` |
+| `SOURCE_DATE_EPOCH` | 1796691600, the time of the commit tagged `v0.2.0` |
 | Service key | kid `006ffaac89d77160`, Ed25519 `MGtyRgWshFXddJTMff1kz_0JHReJbE3hJzPc3loOd9g` (raw key, base64url) |
 | Configuration | `images/key-vault/config/vms.json`, sha256 `51cd4430fd1884cd29013d2d554422bf5d7db63934f2a220d4fe3c2d92a718ac` |
 
@@ -65,8 +78,8 @@ master key, so it stays the same across releases of the image.
 Requires Docker that can run privileged containers, git and Python 3.
 
 ```bash
-git clone --branch v0.1.1 https://github.com/chutesai/chutes-key-vault && cd chutes-key-vault
-images/key-vault/build.sh vms out v0.1.1
+git clone --branch v0.2.0 https://github.com/chutesai/chutes-key-vault && cd chutes-key-vault
+images/key-vault/build.sh vms out v0.2.0
 cat out/digest
 ```
 
@@ -80,10 +93,10 @@ The service answers the validator and attested guests:
 
 | Route | What it does |
 |---|---|
-| `POST /v1/wrap` | Makes a 32-byte volume key inside the TD and returns only its encrypted blob, with the volume, the owner and the owner's approval key sealed in, and a creation receipt signed by the service key |
-| `POST /v1/approve` | Records the owner's signed approval (the container image digests and SSH keys that may open the volume) write-once in the backup bucket |
+| `POST /v1/wrap` | Binds the volume to its owner and approval key (once), makes a 32-byte volume key inside the TD and returns only its encrypted blob, with the volume, the owner and the owner's approval key sealed in, and a creation receipt signed by the service key. Validator only |
+| `POST /v1/approve` | Records the owner's signed approval (the container image digests and SSH keys that may open the volume) write-once in the backup bucket. Validator only |
 | `POST /v1/release` | Releases a volume key, sealed to the guest's key, when the checks above pass |
-| `POST /v1/catalog` | Accepts a signed trust catalog that is newer than the one held |
+| `POST /v1/catalog` | Accepts a signed trust catalog that is newer than the one held and not older than the newest one recorded |
 | `GET /v1/attestation` | Returns a Google-signed Confidential Space token that binds the caller's nonce and the service key |
 | `GET /healthz` | Readiness, the service key and the held catalog |
 
@@ -117,8 +130,8 @@ check.
    jq '{image_digest, source_commit, kid, public_key}' key-vault.json
    ```
 
-   `image_digest` must be the digest above, `source_commit` the commit of tag `v0.1.1`
-   (`git rev-parse 'v0.1.1^{commit}'`), and `kid` and `public_key` the service key above.
+   `image_digest` must be the digest above, `source_commit` the commit of tag `v0.2.0`
+   (`git rev-parse 'v0.2.0^{commit}'`), and `kid` and `public_key` the service key above.
 2. **The image.** Rebuild it from `source_commit` (Build) and compare `out/digest` with
    `image_digest`.
 3. **The running replicas.** With `attestation.json` from Use, check the token's signature
@@ -158,7 +171,7 @@ check.
 | `src/chutes-key-vault/chutes_key_vault` | The service |
 | `images/key-vault` | `Dockerfile`, `build.sh`, the hashed wheel lock and the site configuration |
 | `src/chutes-attest/chutes_attest` | chutes-attest, the verifier the service uses, pinned by `sources.lock.json` |
-| `src/sek8s-common/sek8s_common` | The custody wire format, the report-data tags and the recovery phrase format, which the guest uses too |
+| `src/chutes-guest-common/chutes_guest_common` | The custody wire format, the report-data tags and the recovery phrase format, which the guest uses too |
 | `tests` | Unit tests, the approval vectors and their generator |
 
 ## Licence

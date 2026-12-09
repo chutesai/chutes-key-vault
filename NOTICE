@@ -15,7 +15,7 @@ src/chutes-attest/chutes_attest/
     - gce_endorsement.py: the GCE confidential-computing TCB root certificate
       (GCE-cc-tcb-root_1), published by Google.
 
-src/sek8s-common/sek8s_common/bip39_english.txt
+src/chutes-guest-common/chutes_guest_common/bip39_english.txt
     The BIP-39 English wordlist, bip-0039/english.txt of https://github.com/bitcoin/bips,
     unmodified. BIP 39, by Marek Palatinus, Pavol Rusnak, Aaron Voisine and Sean Bowe, is
     published under the MIT License:

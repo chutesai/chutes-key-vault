@@ -36,7 +36,8 @@ make repro ENV=vms COMMIT=<commit>
 The build is reproducible: two builders that build the same commit get the same manifest digest.
 
 - **Inputs.** The build context is `git archive COMMIT` of `images/key-vault`,
-  `src/chutes-key-vault`, `src/chutes-attest/chutes_attest` and `src/sek8s-common/sek8s_common`, so
+  `src/chutes-key-vault`, `src/chutes-attest/chutes_attest` and
+  `src/chutes-guest-common/chutes_guest_common`, so
   file contents and modes are git's, never the checkout's. The base image is pinned by digest, the
   wheels by hash (`images/key-vault/requirements.lock`, installed with `--require-hashes
   --only-binary=:all:`), and BuildKit by digest.
@@ -47,7 +48,9 @@ The build is reproducible: two builders that build the same commit get the same 
 - **Identity.** The digest depends on the bytes copied into `/opt/kv`, on the final stage's
   instruction text (BuildKit records it in the image history), on the baked configuration and on
   `SOURCE_DATE_EPOCH`. A later commit that leaves these inputs unchanged rebuilds an earlier release
-  with `--epoch <that release's commit time>`.
+  with `--epoch <that release's commit time>`. CI builds every commit, including a pull request's
+  merge commit, with the `SOURCE_DATE_EPOCH` that `README.md` publishes and requires the digest
+  `README.md` publishes.
 - **Output.** `OUT_DIR/image.tar` (an OCI archive), `OUT_DIR/digest` and `OUT_DIR/build.json` (commit,
   epoch, environment, configuration sha256, digest, BuildKit image, builder host).
 
@@ -86,9 +89,10 @@ python3 scripts/vendored.py verify --source <chutes-attest clone> --ref origin/m
 The copy changes only together with the lock, to a chutes-attest commit. The lock pins the
 commit of chutes-attest's tag `v0.8.5`.
 
-`src/sek8s-common/sek8s_common` holds five modules of `sek8s-common`, the shared package of the
-Chutes guest software: `custody_contracts.py` and `custody_crypto.py` (the custody envelope and
-signed documents the guest opens), `report_data_tags.py` (the quote report-data domain tags),
-`owner_phrase.py` and `bip39_english.txt` (the recovery phrase format of the owner's approval key,
-used by the tests and the vector generator). The image copies the first three and `__init__.py`.
-Their code is the guest's, so the service and the guest use the same wire format.
+`src/chutes-guest-common/chutes_guest_common` holds five modules of `chutes-guest-common`, the
+shared package of the Chutes guest software: `custody_contracts.py` and `custody_crypto.py` (the
+custody envelope and signed documents the guest opens), `report_data_tags.py` (the quote
+report-data domain tags), `owner_phrase.py` and `bip39_english.txt` (the recovery phrase format of
+the owner's approval key, used by the tests and the vector generator). The image copies the first
+three and `__init__.py`. They are byte for byte the guest's modules, so the service and the guest
+use the same wire format.

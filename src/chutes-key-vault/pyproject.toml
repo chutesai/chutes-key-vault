@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "chutes-key-vault"
-version = "0.1.1"
+version = "0.2.0"
 description = "Blind key service for Chutes-managed container-volume keys (Confidential Space on Intel TDX)"
 authors = ["Chutes <support@chutes.ai>"]
 license = "LicenseRef-PolyForm-Shield-1.0.0"
@@ -10,7 +10,7 @@ packages = [{include = "chutes_key_vault"}]
 [tool.poetry.dependencies]
 python = ">=3.12,<3.13"
 # The image installs images/key-vault/requirements.lock (hashed) and runs chutes-attest and
-# sek8s-common from this tree's source; these ranges document what that lock satisfies.
+# chutes-guest-common from this tree's source; these ranges document what that lock satisfies.
 dcap-qvl = "0.5.3"
 cryptography = ">=46.0.5"
 httpx = "^0.28.1"

@@ -5,22 +5,40 @@ Space on Intel TDX. The repository's `README.md` covers the build and verificati
 describes the wire formats and the checks. The module docstrings of `chutes_key_vault` give each
 step in full.
 
+## The validator's requests
+
+`/v1/wrap` and `/v1/approve` answer only the validator: each request carries
+`Authorization: Bearer <claim>`, an ES256 JWT under the validator's launch key (the key the baked
+configuration names) with header `typ` `chutes-key-vault-request+jwt` and exactly the claims `iss`
+(`chutes`), `aud` (`chutes-key-vault`), `iat`, `exp` (at most 120 s later), `route` and
+`body_sha256` (sha256 of the canonical JSON body: sorted keys, compact, ASCII). Anything else is
+401 `request_unauthenticated`.
+
 ## Volume keys
 
-`POST /v1/wrap {volume_id, owner_id, approval_key}` makes a 32-byte key K inside the TD and returns
-its blob and a creation receipt signed by the service key. The blob is version 2: K under
-AES-256-GCM with a key derived from the master key, and the volume, the owner and the owner's
-approval public key as associated data. The validator stores blobs, never keys. The owner's client
-checks the receipt against the pinned service key, so the approval key sealed into the volume is
-the owner's.
+`POST /v1/wrap {volume_id, owner_id, approval_key}` binds the volume to its owner and approval key
+and makes a 32-byte key K inside the TD; it returns K's blob and a creation receipt signed by the
+service key. The binding is written once as `gs://<bucket>/approvals/<volume_id>/binding`, sha256
+of `{schema: "chutes-key-vault/volume-binding/v1", volume_id, owner_id, approval_key}` (canonical
+JSON). A retried wrap for the same owner and key makes another blob of the same binding; a wrap for
+another owner or key is 409 `volume_bound`. The blob is version 2: K under AES-256-GCM with a key
+derived from the master key, and the volume, the owner and the owner's approval public key as
+associated data. The validator stores blobs, never keys. The owner's client checks the receipt
+against the pinned service key, so the approval key sealed into the volume is the owner's, and the
+binding keeps any other blob of the volume from being approved or released.
 
 ## Approvals
 
 `POST /v1/approve {blob, approval}` records the owner's signed approval (the allowed container image
-digests and SSH keys, and a sequence number) write-once as `gs://<bucket>/approvals/<volume_id>/<sequence>`,
-which holds the approval's sha256. Sequences are contiguous, the bucket's retention is locked, and
-the service reads every object version (a record is its first generation), so deleting or replacing
-a live object does not roll the latest approval back.
+digests and SSH keys, and a sequence number) write-once as
+`gs://<bucket>/approvals/<volume_id>/<sequence>`, which holds sha256 of `{schema:
+"chutes-key-vault/approval-record/v1", approval_sha256, approval_key}`: the approval and the key
+that signed it. The blob must be the volume's binding (409 `blob_refused`). A volume made before
+bindings existed has none, and its earlier records hold the approval's sha256 alone: its first
+approval or release since binds it to the blob that comes with an approval its key signs, and
+those records stay current for blobs of that binding. Sequences are contiguous, the bucket's
+retention is locked, and the service reads every object version (a record is its first
+generation), so deleting or replacing a live object does not roll the latest approval back.
 
 ## Releases
 
@@ -29,11 +47,12 @@ a live object does not roll the latest approval back.
 1. the blob opens and names the context's volume;
 2. the context is the validator's open context plus three values the measured guest asserts:
    `recipient_key` (its X25519 key for this open), `image_digest` (the container image it will
-   run) and `ssh_key_sha256` (its owner SSH key, or null);
+   run) and `ssh_key_sha256` (its owner SSH key, or null), with `version` 1; or all of that with
+   `version` 2 and the volume's `approval_key`, which must be the blob's;
 3. the validator's ES256 release claim, under its launch key, names the same context, volume,
    server, config and job, and the blob's owner as the owner of the volume, the job and the chute;
-4. the approval is signed by the sealed approval key, lists the image (and the SSH key), and is
-   the volume's latest recorded approval;
+4. the blob is the volume's binding, and the approval is signed by the sealed approval key, lists
+   the image (and the SSH key), and is the volume's latest recorded approval;
 5. the guest's TDX or SEV-SNP evidence binds `report_data_nonce("luks", nonce, sha256(context)) ||
    attested_spki_sha256` and matches an entry of the current signed site trust catalog that
    carries `volume_key_release: true`.
@@ -46,14 +65,29 @@ Google-endorsed firmware at or above its floor, fetched from Google's `gce_tcb_i
 verified under the pinned GCE root.
 
 The answer is K sealed to `recipient_key`, an Ed25519 signature of the service key over
-`{envelope_sha256, context_sha256, volume_id, kid, approval_sha256}`, and the approval, which the
-guest checks and uses to pin the container's SSH keys.
+`{envelope_sha256, context_sha256, volume_id, kid, approval_sha256}` (for a version 2 context also
+`approval_key`), and the approval, which the guest checks and uses to pin the container's SSH keys.
+A guest that asks for a version 2 context states the approval key in its custody record, and the
+owner's client compares it with the creation receipt.
+
+## Trust catalog
+
+The service pulls the signed site trust catalog and accepts pushes of it (`POST /v1/catalog`). It
+keeps a catalog only when it verifies, is not older than the one held, and is not older than the
+newest catalog any replica recorded: before a newer catalog is used, its `issued_at` and the sha256
+of its signed payload are written once as `gs://<bucket>/catalogs/<issued_at>`. A replica loads the
+newest record before it accepts a catalog or releases a key.
 
 ## Master key
 
 Every boot restores it from `gs://<bucket>/master/v1` through Cloud KMS, whose key grants decrypt
 only to the workload identity pool's `attribute.image_digest/<this image's digest>`. The first
 replica that finds no backup makes the key and creates the object with `ifGenerationMatch=0`.
+
+## Limits
+
+A replica serves at most 64 connections at once (another gets 503 `busy`), each socket read or
+write waits at most 10 s, and a request must arrive whole within 20 s.
 
 ## Attestation
 

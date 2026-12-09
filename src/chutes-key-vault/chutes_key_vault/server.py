@@ -6,6 +6,8 @@ Routes:
   made in the TD, only its blob leaves; the receipt is signed by the service key.
 - ``POST /v1/approve`` ``{blob, approval}`` -> ``{sequence, approval_sha256, receipt}``: the
   owner's approval recorded write-once in the approval store.
+- Both carry the validator's request claim as ``Authorization: Bearer`` (``claim.py``); without
+  one they answer 401 ``request_unauthenticated``.
 - ``POST /v1/release`` (``policy.ReleaseService``) -> ``{envelope, signature, approval, entry}``
   or a refusal ``{code, detail}``.
 - ``POST /v1/catalog`` a signed catalog envelope; kept only if it verifies and is not older.
@@ -14,6 +16,11 @@ Routes:
 - ``GET /healthz`` -> readiness, kid, how M was obtained and the held catalog.
 
 Everything crossing the wire is a blob, sealed to a guest key or signed; nothing logs key material.
+
+The server serves at most ``MAX_CONNECTIONS`` connections at once (another gets 503 ``busy`` at
+once), each socket read or write waits at most ``IO_TIMEOUT`` seconds, and a request must arrive
+whole (request line, headers and body) within ``READ_DEADLINE`` seconds, so slow or incomplete
+requests cannot hold the replica.
 """
 
 from __future__ import annotations
@@ -36,11 +43,20 @@ from typing import Optional
 
 from chutes_key_vault import config as config_mod
 from chutes_key_vault import crypto, master
-from chutes_key_vault.catalog import CatalogStore
+from chutes_key_vault.catalog import CatalogStore, CatalogUnavailable
 from chutes_key_vault.firmware import FirmwareIndex
 from chutes_key_vault.policy import Refused, ReleaseService
 
 MAX_BODY = 256 * 1024
+MAX_CONNECTIONS = 64
+IO_TIMEOUT = 10
+READ_DEADLINE = 20
+_BUSY_BODY = b'{"code": "busy", "detail": "the key service is serving too many connections"}'
+BUSY_RESPONSE = (
+    b"HTTP/1.0 503 Service Unavailable\r\nContent-Type: application/json\r\n"
+    b"Content-Length: " + str(len(_BUSY_BODY)).encode() + b"\r\nConnection: close\r\n\r\n"
+    + _BUSY_BODY
+)
 LAUNCHER_SOCKET = "/run/container_launcher/teeserver.sock"
 _HEX64 = re.compile(r"[0-9a-f]{64}")
 
@@ -123,10 +139,60 @@ class State:
         )
 
 
-def make_handler(state: State, *, launcher=launcher_token):
+class BoundedServer(ThreadingHTTPServer):
+    """A ``ThreadingHTTPServer`` with at most ``max_connections`` handler threads."""
+
+    daemon_threads = True
+
+    def __init__(self, address, handler, *, max_connections: int = MAX_CONNECTIONS):
+        self._slots = threading.BoundedSemaphore(max_connections)
+        super().__init__(address, handler)
+
+    def process_request(self, request, client_address):
+        if not self._slots.acquire(blocking=False):
+            try:
+                request.settimeout(1)
+                request.sendall(BUSY_RESPONSE)
+            except OSError:
+                pass
+            self.shutdown_request(request)
+            return
+        try:
+            super().process_request(request, client_address)
+        except BaseException:
+            self._slots.release()
+            raise
+
+    def process_request_thread(self, request, client_address):
+        try:
+            super().process_request_thread(request, client_address)
+        finally:
+            self._slots.release()
+
+
+def make_handler(state: State, *, launcher=launcher_token, deadline: float = READ_DEADLINE):
     class Handler(BaseHTTPRequestHandler):
         server_version = "chutes-key-vault"
         sys_version = ""
+        # Every socket read and write (StreamRequestHandler applies it to the connection).
+        timeout = IO_TIMEOUT
+
+        def setup(self):
+            super().setup()
+            # The whole request must arrive within the deadline, however slowly it trickles in.
+            self._deadline = threading.Timer(deadline, self._expire)
+            self._deadline.daemon = True
+            self._deadline.start()
+
+        def _expire(self):
+            try:
+                self.connection.shutdown(socket.SHUT_RDWR)
+            except OSError:
+                pass
+
+        def finish(self):
+            self._deadline.cancel()
+            super().finish()
 
         def log_message(self, fmt, *args):  # the access log carries no bodies
             log(
@@ -137,12 +203,16 @@ def make_handler(state: State, *, launcher=launcher_token):
 
         def _send(self, status: int, value) -> None:
             raw = json.dumps(value, sort_keys=True).encode()
-            self.send_response(status)
-            self.send_header("Content-Type", "application/json")
-            self.send_header("Content-Length", str(len(raw)))
-            self.send_header("Cache-Control", "no-store")
-            self.end_headers()
-            self.wfile.write(raw)
+            try:
+                self.send_response(status)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Content-Length", str(len(raw)))
+                self.send_header("Cache-Control", "no-store")
+                self.end_headers()
+                self.wfile.write(raw)
+            except OSError:
+                # The caller is gone (or was cut off at the read deadline): nothing to answer.
+                self.close_connection = True
 
         def _refuse(self, status: int, code: str, detail: str) -> None:
             self._send(status, {"code": code, "detail": detail})
@@ -156,12 +226,17 @@ def make_handler(state: State, *, launcher=launcher_token):
                 raise Refused(
                     413 if length > MAX_BODY else 400, "request_invalid", "body size"
                 )
+            raw = self.rfile.read(length)
+            self._deadline.cancel()
+            if len(raw) != length:
+                raise Refused(400, "request_invalid", "the body is incomplete")
             try:
-                return json.loads(self.rfile.read(length))
+                return json.loads(raw)
             except ValueError as exc:
                 raise Refused(400, "request_invalid", "the body is not JSON") from exc
 
         def do_GET(self):  # noqa: N802
+            self._deadline.cancel()
             parts = urllib.parse.urlsplit(self.path)
             if parts.path == "/healthz":
                 status = 200 if state.keys is not None else 503
@@ -215,6 +290,8 @@ def make_handler(state: State, *, launcher=launcher_token):
                 if path == "/v1/catalog":
                     try:
                         changed = state.catalog.offer(body)
+                    except CatalogUnavailable as exc:
+                        raise Refused(503, "catalog_unavailable", str(exc)) from exc
                     except ValueError as exc:
                         raise Refused(409, "catalog_refused", str(exc)) from exc
                     self._send(
@@ -228,6 +305,10 @@ def make_handler(state: State, *, launcher=launcher_token):
                     return
                 if state.keys is None or state.service is None:
                     raise Refused(503, "not_ready", "the master key is not restored")
+                if path in ("/v1/wrap", "/v1/approve"):
+                    state.service.authorize(
+                        path, body, self.headers.get("Authorization")
+                    )
                 if path == "/v1/wrap":
                     answer = state.service.wrap(body)
                     log("wrap", volume_id=body["volume_id"], kid=state.keys.kid)
@@ -257,7 +338,7 @@ def make_handler(state: State, *, launcher=launcher_token):
                     return
                 raise Refused(404, "not_found", "no such route")
             except Refused as exc:
-                if path in ("/v1/release", "/v1/approve"):
+                if path in ("/v1/release", "/v1/approve", "/v1/wrap"):
                     log(
                         path.rsplit("/", 1)[-1] + "_refused",
                         code=exc.code,
@@ -299,9 +380,9 @@ def main() -> None:
     from chutes_key_vault.store import GcsApprovalStore
 
     cfg = config_mod.load()
-    catalog = CatalogStore(cfg.catalog)
     token = FederatedToken(cfg.wip_audience)
     store = GcsApprovalStore(cfg.backup_bucket, cfg.approval_prefix, token.get)
+    catalog = CatalogStore(cfg.catalog, records=store)
     state = State(cfg, catalog, store=store)
     state.image_digest = own_image_digest(TOKEN_FILE)
     log(
@@ -316,10 +397,7 @@ def main() -> None:
         target=obtain_master, args=(state, backend, stop), daemon=True
     ).start()
     threading.Thread(target=catalog.run_puller, args=(stop,), daemon=True).start()
-    server = ThreadingHTTPServer(
-        ("0.0.0.0", cfg.listen_port), make_handler(state)
-    )  # nosec B104
-    server.daemon_threads = True
+    server = BoundedServer(("0.0.0.0", cfg.listen_port), make_handler(state))  # nosec B104
     log("listening", port=cfg.listen_port)
     try:
         server.serve_forever()
