@@ -6,8 +6,8 @@ register from the log and the boot-time baseline it already trusts, compares the
 register value in the hardware evidence, then reads the events.
 
 This module is byte-identical in the guest image (``chutes_guest_common/runtime_events.py``), in
-chutes-attest (``chutes_attest/runtime_events.py``) and in the Chutes validator
-(``api/server/runtime_events.py``). It uses the standard library only.
+chutes-attest (``chutes_attest/runtime_events.py``) and in the Chutes validator. It uses the
+standard library only.
 
 **Registers.** Intel TDX: RTMR3 (SHA-384), over the boot-time value the release's measurement pin
 states (``runtime_rtmr3``). Google Cloud SEV-SNP: the GCE vTPM's PCR15 (SHA-256 bank), over zero.

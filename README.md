@@ -72,8 +72,8 @@ The service does not:
 |---|---|
 | Version | 0.3.0, tag `v0.3.0` |
 | Source commit | The commit tagged `v0.3.0`, which holds this file |
-| Image digest | `sha256:eec825eb57c7d9099fb067a920f761faae1d2feb9ebbbddd71f000c9187cb902` |
-| `SOURCE_DATE_EPOCH` | 1796950800, the time of the commit tagged `v0.3.0` |
+| Image digest | `sha256:a4a96b1deca708d08595a78b20f6f0c5511dc89cfeed7ad5d846517c1c2f36ca` |
+| `SOURCE_DATE_EPOCH` | 1796954400, the time of the commit tagged `v0.3.0` |
 | Service key | kid `006ffaac89d77160`, Ed25519 `MGtyRgWshFXddJTMff1kz_0JHReJbE3hJzPc3loOd9g` (raw key, base64url) |
 | Configuration | `images/key-vault/config/vms.json`, sha256 `51cd4430fd1884cd29013d2d554422bf5d7db63934f2a220d4fe3c2d92a718ac` |
 

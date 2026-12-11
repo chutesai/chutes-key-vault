@@ -24,7 +24,7 @@ VECTORS = REPO / "tests" / "fixtures" / "runtime_events_vectors.json"
 MODULE = REPO / "src" / "chutes-guest-common" / "chutes_guest_common" / "runtime_events.py"
 # sha256 of chutes-runtime-events/v1's module, the same bytes in the guest, chutes-attest 0.9.0
 # and the validator: a change to the protocol changes this pin in every copy.
-MODULE_SHA256 = "102d15966118f60083705fe26a4ecb12a4f62c7603f011776e8638276262563a"
+MODULE_SHA256 = "0f75157be441cc8605e79e306cb7d8ec9264eaadfd7343438b420d87b289cb5f"
 DOCUMENT = json.loads(VECTORS.read_text())
 
 
