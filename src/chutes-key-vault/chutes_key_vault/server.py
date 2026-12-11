@@ -47,7 +47,8 @@ from chutes_key_vault.catalog import CatalogStore, CatalogUnavailable
 from chutes_key_vault.firmware import FirmwareIndex
 from chutes_key_vault.policy import Refused, ReleaseService
 
-MAX_BODY = 256 * 1024
+# A release's evidence may carry the guest's runtime event log, itself at most 512 KiB.
+MAX_BODY = 1024 * 1024
 MAX_CONNECTIONS = 64
 IO_TIMEOUT = 10
 READ_DEADLINE = 20

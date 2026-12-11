@@ -18,6 +18,7 @@ COPY src/chutes-guest-common/chutes_guest_common/__init__.py \
      src/chutes-guest-common/chutes_guest_common/custody_crypto.py \
      src/chutes-guest-common/chutes_guest_common/custody_contracts.py \
      src/chutes-guest-common/chutes_guest_common/report_data_tags.py \
+     src/chutes-guest-common/chutes_guest_common/runtime_events.py \
      /opt/kv/app/chutes_guest_common/
 COPY images/key-vault/config/${VAULT_ENV}.json /opt/kv/etc/config.json
 RUN find /opt/kv -name __pycache__ -prune -exec rm -rf {} + \

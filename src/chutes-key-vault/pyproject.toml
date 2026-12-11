@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "chutes-key-vault"
-version = "0.2.0"
+version = "0.3.0"
 description = "Blind key service for Chutes-managed container-volume keys (Confidential Space on Intel TDX)"
 authors = ["Chutes <support@chutes.ai>"]
 license = "LicenseRef-PolyForm-Shield-1.0.0"

@@ -382,6 +382,30 @@ def test_catalog_push_and_release_route(
     assert _call(base, "/nope")[0] == 404
 
 
+def test_a_release_body_holds_a_full_runtime_event_log(running, keys):
+    """A release may carry a runtime event log of up to 512 KiB: such a body is read (and refused
+    here for its shape); a body over the bound is 413."""
+    from chutes_guest_common import runtime_events as rt
+
+    state, base, _ = running
+    state.ready(keys, "restored")
+    log = {"pad": "x" * rt.MAX_LOG_BYTES}
+    body = {"blob": {}, "evidence": {"runtime_events": log}, "pad": "y" * (256 * 1024)}
+    status, refusal = _call(base, "/v1/release", body)
+    assert (status, refusal["code"]) == (400, "request_invalid")
+    port = int(base.rsplit(":", 1)[1])
+    with socket.create_connection(("127.0.0.1", port)) as oversized:
+        oversized.sendall(
+            b"POST /v1/release HTTP/1.0\r\nContent-Length: %d\r\n\r\n" % (server.MAX_BODY + 1)
+        )
+        oversized.settimeout(5)
+        answer = b""
+        while chunk := oversized.recv(4096):
+            answer += chunk
+    assert answer.startswith(b"HTTP/1.0 413")
+    assert json.loads(answer.split(b"\r\n\r\n", 1)[1])["code"] == "request_invalid"
+
+
 def test_obtain_master_retries_until_kms_answers(keys, launch_key, publisher, helpers):
     from chutes_key_vault import master
 

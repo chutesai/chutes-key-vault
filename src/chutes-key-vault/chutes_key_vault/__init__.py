@@ -7,4 +7,4 @@ only inside that guest. The master key is restored on every boot from a Cloud KM
 released only to the published image digest.
 """
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"

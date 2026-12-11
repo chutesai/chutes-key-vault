@@ -55,7 +55,8 @@ generation), so deleting or replacing a live object does not roll the latest app
    the image (and the SSH key), and is the volume's latest recorded approval;
 5. the guest's TDX or SEV-SNP evidence binds `report_data_nonce("luks", nonce, sha256(context)) ||
    attested_spki_sha256` and matches an entry of the current signed site trust catalog that
-   carries `volume_key_release: true`.
+   carries `volume_key_release: true`; for an entry that records runtime events, the guest's event
+   log in the evidence holds (Runtime events, below).
 
 The service verifies the evidence itself with chutes-attest: the Intel and AMD certificate chains;
 for TDX, the instance identity token the validator signs for a GCP TDX instance in Chutes' own
@@ -69,6 +70,51 @@ The answer is K sealed to `recipient_key`, an Ed25519 signature of the service k
 `approval_key`), and the approval, which the guest checks and uses to pin the container's SSH keys.
 A guest that asks for a version 2 context states the approval key in its custody record, and the
 owner's client compares it with the creation receipt.
+
+## Runtime events
+
+A guest image whose signed catalog manifest carries `"runtime_events": {"protocol":
+"chutes-runtime-events/v1"}` extends one event into its runtime register before each step takes
+effect: the agent's start (`agent-ready`), an operator login to the guest (`guest-ops`), a container
+placement, each key's arrival (`key-release`) and the placement's end (`teardown`). Each event's
+digest is `H(label || 0x00 || canonical body)` and the register becomes `H(register || digest)`, H
+being SHA-384 for RTMR3 and SHA-256 for PCR15. `chutes_guest_common/runtime_events.py` is the
+protocol, byte for byte the guest's and chutes-attest's module.
+
+For such an entry the release's `evidence` must carry the guest's log as `runtime_events`, taken
+with the quote:
+
+```
+{"schema": "chutes-runtime-events/v1/event-log", "register": "rtmr3" | "pcr15",
+ "algorithm": "sha384" | "sha256", "baseline": hex, "events": [{"label", "digest", "body_b64"}]}
+```
+
+The service then requires:
+
+1. **The log.** Its exact shape, this platform's register and hash, the baseline the service uses
+   (never the log's own: on TDX the entry's RTMR3, which is the register's boot-time value; on
+   SEV-SNP zero), known labels, canonical bodies of each label's exact shape, and every digest
+   recomputed.
+2. **The register.** On TDX, MRTD and RTMR0-2 are compared as pinned and the quoted RTMR3 must be
+   the entry's RTMR3 extended by the log. On SEV-SNP on Google Cloud, the log must replay over zero
+   to PCR15 of the verified vTPM quote.
+3. **The order.** No `guest-ops` event anywhere in the boot (`guest_ops_seen`); the first event is
+   `agent-ready` and the last one names the key the quote binds (`attested_spki_sha256`); a
+   placement opens only when none is open or interrupted by an agent restart; a key release names
+   the open placement and a key it declares; a teardown names the open or interrupted placement
+   and its generation.
+4. **The placement.** The open placement is the one this release is for: the context's
+   `config_id`, `server_id`, `job_id`, `enrollment_generation`, `placement_generation` and
+   `image_digest`, the blob's owner, and the volume among its volumes (`placement_missing`,
+   `placement_mismatch`).
+
+A refusal answers 409 with the protocol's code (`event_log_missing`, `event_log_invalid`,
+`event_log_baseline`, `event_log_mismatch`, `guest_ops_seen`, `agent_ready_missing`,
+`agent_key_mismatch`, `placement_not_closed`, `key_release_foreign`, `teardown_unmatched`,
+`placement_missing` or `placement_mismatch`). An entry without the block compares every register as
+pinned and does not read a log; an entry with any other value of the block admits nothing. The
+shared vectors are `tests/fixtures/runtime_events_vectors.json`, written by
+`tests/fixtures/generate_runtime_events_vectors.py`.
 
 ## Trust catalog
 
@@ -87,7 +133,8 @@ replica that finds no backup makes the key and creates the object with `ifGenera
 ## Limits
 
 A replica serves at most 64 connections at once (another gets 503 `busy`), each socket read or
-write waits at most 10 s, and a request must arrive whole within 20 s.
+write waits at most 10 s, a request must arrive whole within 20 s, and a body is at most 1 MiB (a
+release may carry a runtime event log of up to 512 KiB).
 
 ## Attestation
 
@@ -100,4 +147,6 @@ The configuration is baked into the image (`images/key-vault/config/<env>.json`)
 new digest. Build with `images/key-vault/build.sh [--config FILE] [--epoch SECONDS] <env> <out-dir>
 [commit]` (see `BUILD.md`) and test with `make test`. The shared approval vectors are
 `tests/fixtures/volume_approval_vectors.json`, written by
-`tests/fixtures/generate_volume_approval_vectors.py`.
+`tests/fixtures/generate_volume_approval_vectors.py`; the runtime events vectors are
+`tests/fixtures/runtime_events_vectors.json`, written by
+`tests/fixtures/generate_runtime_events_vectors.py`.

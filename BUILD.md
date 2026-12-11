@@ -19,8 +19,9 @@ digests; the image's packages at the image's versions, plus pytest), then runs:
 - `tests/unit/key_vault` with `--confcutdir=tests/unit/key_vault`; `scripts/no_skips.py` fails the
   run if any test is skipped;
 - `tests/tooling` (the vendored-sources checker);
-- `tests/fixtures/generate_volume_approval_vectors.py --check`: the shared approval vectors are
-  the generator's output, byte for byte;
+- `tests/fixtures/generate_volume_approval_vectors.py --check` and
+  `tests/fixtures/generate_runtime_events_vectors.py --check`: the shared approval and runtime
+  events vectors are their generators' output, byte for byte;
 - `scripts/vendored.py check`: the vendored chutes-attest copy is the pinned one.
 
 `make lock` re-resolves `requirements-test.txt` from `requirements-test.in` with `uv`.
@@ -89,10 +90,12 @@ python3 scripts/vendored.py verify --source <chutes-attest clone> --ref origin/m
 The copy changes only together with the lock, to a chutes-attest commit. The lock pins the
 commit of chutes-attest's tag `v0.8.5`.
 
-`src/chutes-guest-common/chutes_guest_common` holds five modules of `chutes-guest-common`, the
+`src/chutes-guest-common/chutes_guest_common` holds six modules of `chutes-guest-common`, the
 shared package of the Chutes guest software: `custody_contracts.py` and `custody_crypto.py` (the
 custody envelope and signed documents the guest opens), `report_data_tags.py` (the quote
-report-data domain tags), `owner_phrase.py` and `bip39_english.txt` (the recovery phrase format of
-the owner's approval key, used by the tests and the vector generator). The image copies the first
-three and `__init__.py`. They are byte for byte the guest's modules, so the service and the guest
-use the same wire format.
+report-data domain tags), `runtime_events.py` (`chutes-runtime-events/v1`: the guest's runtime
+event log, its replay and its rules; chutes-attest carries the same module), `owner_phrase.py` and
+`bip39_english.txt` (the recovery phrase format of the owner's approval key, used by the tests and
+the vector generator). The image copies `custody_crypto.py`, `custody_contracts.py`,
+`report_data_tags.py`, `runtime_events.py` and `__init__.py`. They are byte for byte the guest's
+modules, so the service and the guest use the same wire format and the same event rules.
