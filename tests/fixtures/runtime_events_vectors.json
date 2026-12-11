@@ -1,0 +1,2398 @@
+{
+ "cases": [
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "open-placement",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39",
+   "register": "rtmr3",
+   "result": {
+    "code": null,
+    "events": 2,
+    "placement": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+    "register_value": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39"
+   },
+   "why": "agent-ready, then the expected placement"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJraW5kIjoidm9sdW1lLWtleSIsInBhdGgiOiJrZXktdmF1bHQiLCJ2b2x1bWVfaWQiOiIzZjBjOWE1Mi02ZDFlLTRiN2EtOWMyZi04ZTVkMWE3YjRjNjAifQ==",
+      "digest": "4224061b26a89167e4f6154d6968627fc433e51226ad3d3225b73fa88b781dcf4930dcea206b6ef1b633008ee980ae00",
+      "label": "chutes-runtime-events/v1/key-release"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "open-placement-with-its-key",
+   "quoted": "d91204cfe8588d84da2ae9a6857ad0b37d49bf3accce14a18df40b682c2566ebebb9c7f8e58c662c4a9aa20290c2c392",
+   "register": "rtmr3",
+   "result": {
+    "code": null,
+    "events": 3,
+    "placement": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+    "register_value": "d91204cfe8588d84da2ae9a6857ad0b37d49bf3accce14a18df40b682c2566ebebb9c7f8e58c662c4a9aa20290c2c392"
+   },
+   "why": "the placement's volume key arrived earlier"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImUxYTNjNWY3LTliMmQtNGM2ZS04ZjBhLTNiNWQ3ZjlhMWMyOCIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImU3ZTk1ZjE2ZjRmYTc4ODJlMmY4ODZhZDI0NWU5MzI0YjczOGI1NWI5NWZjZTdhMGQ5NjkxYTQzNGMzYjg5ZWEiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjozLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "8671d5062bb3cf2cfb3e3431cb4efdffceec8c77196940e14c8fbe85478487a5cc324b9fd320f414f1366c8efadcb55d",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJjb25maWdfaWQiOiJlMWEzYzVmNy05YjJkLTRjNmUtOGYwYS0zYjVkN2Y5YTFjMjgiLCJwbGFjZW1lbnRfZ2VuZXJhdGlvbiI6MywicmVhc29uIjoic3RvcCJ9",
+      "digest": "20442550ff536f305110f7a26d063972e2e69280510d7dde75ac4dee1ec27c1a10ea4d9a309d0638fa77cf54be7bc436",
+      "label": "chutes-runtime-events/v1/teardown"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "after-a-closed-placement",
+   "quoted": "ce3469908f1bcf46163fbd72d879ad7c0bb0badcbf26011649ee0c74fa5f177ae973591e81daed33e2d4e66c8fbe3a6d",
+   "register": "rtmr3",
+   "result": {
+    "code": null,
+    "events": 4,
+    "placement": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+    "register_value": "ce3469908f1bcf46163fbd72d879ad7c0bb0badcbf26011649ee0c74fa5f177ae973591e81daed33e2d4e66c8fbe3a6d"
+   },
+   "why": "an earlier placement was torn down first"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImUxYTNjNWY3LTliMmQtNGM2ZS04ZjBhLTNiNWQ3ZjlhMWMyOCIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImU3ZTk1ZjE2ZjRmYTc4ODJlMmY4ODZhZDI0NWU5MzI0YjczOGI1NWI5NWZjZTdhMGQ5NjkxYTQzNGMzYjg5ZWEiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjozLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "8671d5062bb3cf2cfb3e3431cb4efdffceec8c77196940e14c8fbe85478487a5cc324b9fd320f414f1366c8efadcb55d",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjb25maWdfaWQiOiJlMWEzYzVmNy05YjJkLTRjNmUtOGYwYS0zYjVkN2Y5YTFjMjgiLCJwbGFjZW1lbnRfZ2VuZXJhdGlvbiI6MywicmVhc29uIjoicmVzdGFydCJ9",
+      "digest": "6e3cda5c3c1a49ffe14fb6999fc3514821ec3b68c7629da216479859f6f6d52d52a338ea8f5e65afb1a8e1f1daf3b901",
+      "label": "chutes-runtime-events/v1/teardown"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "after-a-restart",
+   "quoted": "8e31575daa9db783b64c2a7a956e206cb1ddac60954b75039b171970433ba689fcc4e05467e66a43acc8d7c92e807159",
+   "register": "rtmr3",
+   "result": {
+    "code": null,
+    "events": 5,
+    "placement": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+    "register_value": "8e31575daa9db783b64c2a7a956e206cb1ddac60954b75039b171970433ba689fcc4e05467e66a43acc8d7c92e807159"
+   },
+   "why": "a restart interrupted the earlier placement; the restarted agent retired it"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0000000000000000000000000000000000000000000000000000000000000000",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha256",
+    "baseline": "0000000000000000000000000000000000000000000000000000000000000000",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "c4ded0276c3e74214661e9739dbd5d3a7358d02d55f4aca2cb76101b458346f4",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "db9c034c84cbda12917e68c7485d31c6792c411a9830cfeb4f9f726f05e61396",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "pcr15",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "pcr15-open-placement",
+   "quoted": "99fbd6d1f9162772600eca6f74bd7500039782382151a6663f537fcdcd72446d",
+   "register": "pcr15",
+   "result": {
+    "code": null,
+    "events": 2,
+    "placement": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+    "register_value": "99fbd6d1f9162772600eca6f74bd7500039782382151a6663f537fcdcd72446d"
+   },
+   "why": "the same log on Google Cloud SEV-SNP's PCR15, over zero"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJqdGlfc2hhMjU2IjoiNjk5YjhmM2ZiOTk3MGFlZDYwNTFhNDIwZWNlNDI2MDUyMTYzZjk0YzAzNmQxOTI4NDlkY2VkYjk4NTM2Njk4OCIsInNlY3JldHMiOmZhbHNlLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzc2hfa2V5X3NoYTI1NiI6IjVhMTI1MzlmNWY1NGU2NjNhODVjZGU0YTg1ZTYwNTdhNTc2YjZjMDY5NjE1MGQ2OWI0N2VjZmY4Nzk5NWE1M2QifQ==",
+      "digest": "4527927a50cb5a259e6883153ff6a2fbcea44b49a35fb3e9e4883de682a82e25c59b8e1f326c3893a142662c82535bd2",
+      "label": "chutes-runtime-events/v1/guest-ops"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "guest-ops-idle",
+   "quoted": "cc387b00687003045106ee7666ca36f08baa46d8a12e38626b87b4a8233b74f73151e2dae1f4c34d74370d6c3f557090",
+   "register": "rtmr3",
+   "result": {
+    "code": "guest_ops_seen",
+    "events": 2,
+    "placement": null,
+    "register_value": "cc387b00687003045106ee7666ca36f08baa46d8a12e38626b87b4a8233b74f73151e2dae1f4c34d74370d6c3f557090"
+   },
+   "why": "a guest login on an idle guest"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJqdGlfc2hhMjU2IjoiNjk5YjhmM2ZiOTk3MGFlZDYwNTFhNDIwZWNlNDI2MDUyMTYzZjk0YzAzNmQxOTI4NDlkY2VkYjk4NTM2Njk4OCIsInNlY3JldHMiOmZhbHNlLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzc2hfa2V5X3NoYTI1NiI6IjVhMTI1MzlmNWY1NGU2NjNhODVjZGU0YTg1ZTYwNTdhNTc2YjZjMDY5NjE1MGQ2OWI0N2VjZmY4Nzk5NWE1M2QifQ==",
+      "digest": "4527927a50cb5a259e6883153ff6a2fbcea44b49a35fb3e9e4883de682a82e25c59b8e1f326c3893a142662c82535bd2",
+      "label": "chutes-runtime-events/v1/guest-ops"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "guest-ops-before-placement",
+   "quoted": "fe134d01a19ffb865e69fdfa19237fe95e2bb4ee864bcea62f2cab357f0ae10a6b25005a5e303ffa32a43d1ea8060755",
+   "register": "rtmr3",
+   "result": {
+    "code": "guest_ops_seen",
+    "events": 3,
+    "placement": null,
+    "register_value": "fe134d01a19ffb865e69fdfa19237fe95e2bb4ee864bcea62f2cab357f0ae10a6b25005a5e303ffa32a43d1ea8060755"
+   },
+   "why": "a guest login, then a placement"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJqdGlfc2hhMjU2IjoiNjk5YjhmM2ZiOTk3MGFlZDYwNTFhNDIwZWNlNDI2MDUyMTYzZjk0YzAzNmQxOTI4NDlkY2VkYjk4NTM2Njk4OCIsInNlY3JldHMiOmZhbHNlLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzc2hfa2V5X3NoYTI1NiI6IjVhMTI1MzlmNWY1NGU2NjNhODVjZGU0YTg1ZTYwNTdhNTc2YjZjMDY5NjE1MGQ2OWI0N2VjZmY4Nzk5NWE1M2QifQ==",
+      "digest": "4527927a50cb5a259e6883153ff6a2fbcea44b49a35fb3e9e4883de682a82e25c59b8e1f326c3893a142662c82535bd2",
+      "label": "chutes-runtime-events/v1/guest-ops"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "guest-ops-after-placement",
+   "quoted": "c28b2f02aff0e9a6be8de589990ffb6a26df3e61e55e3b803d71bd75c58ae3ad408870af2f6bb9f9f88ea87bbdf0e6e8",
+   "register": "rtmr3",
+   "result": {
+    "code": "guest_ops_seen",
+    "events": 3,
+    "placement": null,
+    "register_value": "c28b2f02aff0e9a6be8de589990ffb6a26df3e61e55e3b803d71bd75c58ae3ad408870af2f6bb9f9f88ea87bbdf0e6e8"
+   },
+   "why": "a guest login during the placement"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImUxYTNjNWY3LTliMmQtNGM2ZS04ZjBhLTNiNWQ3ZjlhMWMyOCIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImU3ZTk1ZjE2ZjRmYTc4ODJlMmY4ODZhZDI0NWU5MzI0YjczOGI1NWI5NWZjZTdhMGQ5NjkxYTQzNGMzYjg5ZWEiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjozLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "8671d5062bb3cf2cfb3e3431cb4efdffceec8c77196940e14c8fbe85478487a5cc324b9fd320f414f1366c8efadcb55d",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJjb25maWdfaWQiOiJlMWEzYzVmNy05YjJkLTRjNmUtOGYwYS0zYjVkN2Y5YTFjMjgiLCJwbGFjZW1lbnRfZ2VuZXJhdGlvbiI6MywicmVhc29uIjoic3RvcCJ9",
+      "digest": "20442550ff536f305110f7a26d063972e2e69280510d7dde75ac4dee1ec27c1a10ea4d9a309d0638fa77cf54be7bc436",
+      "label": "chutes-runtime-events/v1/teardown"
+     },
+     {
+      "body_b64": "eyJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJqdGlfc2hhMjU2IjoiNjk5YjhmM2ZiOTk3MGFlZDYwNTFhNDIwZWNlNDI2MDUyMTYzZjk0YzAzNmQxOTI4NDlkY2VkYjk4NTM2Njk4OCIsInNlY3JldHMiOmZhbHNlLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzc2hfa2V5X3NoYTI1NiI6IjVhMTI1MzlmNWY1NGU2NjNhODVjZGU0YTg1ZTYwNTdhNTc2YjZjMDY5NjE1MGQ2OWI0N2VjZmY4Nzk5NWE1M2QifQ==",
+      "digest": "4527927a50cb5a259e6883153ff6a2fbcea44b49a35fb3e9e4883de682a82e25c59b8e1f326c3893a142662c82535bd2",
+      "label": "chutes-runtime-events/v1/guest-ops"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "guest-ops-after-teardown",
+   "quoted": "19fe3b98eba5c5eeaddb506997f4e6f8bc08281c94652e3ed79f3f5e0da18f550962b99bdcbc4af893d5a2768d5d6452",
+   "register": "rtmr3",
+   "result": {
+    "code": "guest_ops_seen",
+    "events": 5,
+    "placement": null,
+    "register_value": "19fe3b98eba5c5eeaddb506997f4e6f8bc08281c94652e3ed79f3f5e0da18f550962b99bdcbc4af893d5a2768d5d6452"
+   },
+   "why": "a guest login between two placements"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJqdGlfc2hhMjU2IjoiNjk5YjhmM2ZiOTk3MGFlZDYwNTFhNDIwZWNlNDI2MDUyMTYzZjk0YzAzNmQxOTI4NDlkY2VkYjk4NTM2Njk4OCIsInNlY3JldHMiOmZhbHNlLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzc2hfa2V5X3NoYTI1NiI6IjVhMTI1MzlmNWY1NGU2NjNhODVjZGU0YTg1ZTYwNTdhNTc2YjZjMDY5NjE1MGQ2OWI0N2VjZmY4Nzk5NWE1M2QifQ==",
+      "digest": "4527927a50cb5a259e6883153ff6a2fbcea44b49a35fb3e9e4883de682a82e25c59b8e1f326c3893a142662c82535bd2",
+      "label": "chutes-runtime-events/v1/guest-ops"
+     },
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "guest-ops-first",
+   "quoted": "1dc4d82b39bc7a4b4e7aa159ce207ecdc0b0c707b56b0e53ca6297e366e1d3393de86944183004dd50219e8dc224ca56",
+   "register": "rtmr3",
+   "result": {
+    "code": "guest_ops_seen",
+    "events": 3,
+    "placement": null,
+    "register_value": "1dc4d82b39bc7a4b4e7aa159ce207ecdc0b0c707b56b0e53ca6297e366e1d3393de86944183004dd50219e8dc224ca56"
+   },
+   "why": "a guest login before the agent's first start: checked before the order"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0000000000000000000000000000000000000000000000000000000000000000",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha256",
+    "baseline": "0000000000000000000000000000000000000000000000000000000000000000",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "c4ded0276c3e74214661e9739dbd5d3a7358d02d55f4aca2cb76101b458346f4",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJqdGlfc2hhMjU2IjoiNjk5YjhmM2ZiOTk3MGFlZDYwNTFhNDIwZWNlNDI2MDUyMTYzZjk0YzAzNmQxOTI4NDlkY2VkYjk4NTM2Njk4OCIsInNlY3JldHMiOmZhbHNlLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzc2hfa2V5X3NoYTI1NiI6IjVhMTI1MzlmNWY1NGU2NjNhODVjZGU0YTg1ZTYwNTdhNTc2YjZjMDY5NjE1MGQ2OWI0N2VjZmY4Nzk5NWE1M2QifQ==",
+      "digest": "21d9d30cd5075526823a6c725277fe399f864597590d2c8c21e75568d0a5d80b",
+      "label": "chutes-runtime-events/v1/guest-ops"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "db9c034c84cbda12917e68c7485d31c6792c411a9830cfeb4f9f726f05e61396",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "pcr15",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "pcr15-guest-ops",
+   "quoted": "314def568897cfb76f4d41533435fbefc60ec049f69010b3874a200199b9dc18",
+   "register": "pcr15",
+   "result": {
+    "code": "guest_ops_seen",
+    "events": 3,
+    "placement": null,
+    "register_value": "314def568897cfb76f4d41533435fbefc60ec049f69010b3874a200199b9dc18"
+   },
+   "why": "a guest login on Google Cloud SEV-SNP"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "replay-mismatch",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa38",
+   "register": "rtmr3",
+   "result": {
+    "code": "event_log_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39"
+   },
+   "why": "the quoted register differs in one bit"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "truncated",
+   "quoted": "c28b2f02aff0e9a6be8de589990ffb6a26df3e61e55e3b803d71bd75c58ae3ad408870af2f6bb9f9f88ea87bbdf0e6e8",
+   "register": "rtmr3",
+   "result": {
+    "code": "event_log_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39"
+   },
+   "why": "the guest login after the placement is cut from the log"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "omitted",
+   "quoted": "fe134d01a19ffb865e69fdfa19237fe95e2bb4ee864bcea62f2cab357f0ae10a6b25005a5e303ffa32a43d1ea8060755",
+   "register": "rtmr3",
+   "result": {
+    "code": "event_log_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39"
+   },
+   "why": "the guest login before the placement is left out of the log"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJraW5kIjoidm9sdW1lLWtleSIsInBhdGgiOiJrZXktdmF1bHQiLCJ2b2x1bWVfaWQiOiIzZjBjOWE1Mi02ZDFlLTRiN2EtOWMyZi04ZTVkMWE3YjRjNjAifQ==",
+      "digest": "4224061b26a89167e4f6154d6968627fc433e51226ad3d3225b73fa88b781dcf4930dcea206b6ef1b633008ee980ae00",
+      "label": "chutes-runtime-events/v1/key-release"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "reordered",
+   "quoted": "d91204cfe8588d84da2ae9a6857ad0b37d49bf3accce14a18df40b682c2566ebebb9c7f8e58c662c4a9aa20290c2c392",
+   "register": "rtmr3",
+   "result": {
+    "code": "event_log_mismatch",
+    "events": 3,
+    "placement": null,
+    "register_value": "ac14cb6bc010f395aeb5cdd3090447e39876631b794bbbf454ac8d0bf6ce6be292523470e3d06b1f64159743b862bb04"
+   },
+   "why": "two events swapped"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0000000000000000000000000000000000000000000000000000000000000000",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha256",
+    "baseline": "0000000000000000000000000000000000000000000000000000000000000000",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "c4ded0276c3e74214661e9739dbd5d3a7358d02d55f4aca2cb76101b458346f4",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "db9c034c84cbda12917e68c7485d31c6792c411a9830cfeb4f9f726f05e61396",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "pcr15",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "pcr15-zero",
+   "quoted": "0000000000000000000000000000000000000000000000000000000000000000",
+   "register": "pcr15",
+   "result": {
+    "code": "event_log_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "99fbd6d1f9162772600eca6f74bd7500039782382151a6663f537fcdcd72446d"
+   },
+   "why": "a PCR15 still at zero against a log of events"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiYW5vdGhlci1ib290Iiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "4527927a50cb5a259e6883153ff6a2fbcea44b49a35fb3e9e4883de682a82e25c59b8e1f326c3893a142662c82535bd2",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "rewritten-body",
+   "quoted": "fe134d01a19ffb865e69fdfa19237fe95e2bb4ee864bcea62f2cab357f0ae10a6b25005a5e303ffa32a43d1ea8060755",
+   "register": "rtmr3",
+   "result": {
+    "code": "event_log_invalid",
+    "events": null,
+    "placement": null,
+    "register_value": null
+   },
+   "why": "the guest login's body replaced by another agent-ready"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "700da4e528466c3b334c52790c2c14cf448cefc8ebb732bec44c8c4050e23bb36a25b114f540ad6418ef83188452ab0a",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "log-baseline",
+   "quoted": "93b1b70a66d7f21c0dbafa666cb2ea7ff0e3a8042de5bf87348b99900082cf8cd42d6ac2558824df3ef539e8656c4d6d",
+   "register": "rtmr3",
+   "result": {
+    "code": "event_log_baseline",
+    "events": null,
+    "placement": null,
+    "register_value": null
+   },
+   "why": "the log states its own baseline"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha256",
+    "baseline": "0000000000000000000000000000000000000000000000000000000000000000",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "c4ded0276c3e74214661e9739dbd5d3a7358d02d55f4aca2cb76101b458346f4",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "db9c034c84cbda12917e68c7485d31c6792c411a9830cfeb4f9f726f05e61396",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "pcr15",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "other-register",
+   "quoted": "99fbd6d1f9162772600eca6f74bd7500039782382151a6663f537fcdcd72446d",
+   "register": "rtmr3",
+   "result": {
+    "code": "event_log_invalid",
+    "events": null,
+    "placement": null,
+    "register_value": null
+   },
+   "why": "a PCR15 log presented for RTMR3"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "ewogImJvb3RfaWQiOiAiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwKICJzZXJ2ZXJfaWQiOiAiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0IiwKICJhZ2VudF9zcGtpX3NoYTI1NiI6ICI5NmFiMzk1NmVhN2IzOTZhNGY0MGRiZTM4YmMyOWNhZTY5M2QyMjhmODdjZDQxYTI2YjEwZWM5YzJiZTBlM2Q4Igp9",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "non-canonical-body",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39",
+   "register": "rtmr3",
+   "result": {
+    "code": "event_log_invalid",
+    "events": null,
+    "placement": null,
+    "register_value": null
+   },
+   "why": "a body that is not canonical JSON"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-owner-vm/v1/ownership-event"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "unknown-label",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39",
+   "register": "rtmr3",
+   "result": {
+    "code": "event_log_invalid",
+    "events": null,
+    "placement": null,
+    "register_value": null
+   },
+   "why": "a label outside the protocol"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222E12C272C6F6CD5DB2F7EAD2CD9BD0017E30D1105049DEC303AA53DAA476CB51C458BDF49F3FF537B9A65D376432EF",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "upper-case-digest",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39",
+   "register": "rtmr3",
+   "result": {
+    "code": "event_log_invalid",
+    "events": null,
+    "placement": null,
+    "register_value": null
+   },
+   "why": "a digest in upper case"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "note": "x",
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "extra-key",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39",
+   "register": "rtmr3",
+   "result": {
+    "code": "event_log_invalid",
+    "events": null,
+    "placement": null,
+    "register_value": null
+   },
+   "why": "a log with a key outside its shape"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "empty",
+   "quoted": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "register": "rtmr3",
+   "result": {
+    "code": "agent_ready_missing",
+    "events": 0,
+    "placement": null,
+    "register_value": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4"
+   },
+   "why": "the register at its boot value and no event"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "placement-first",
+   "quoted": "110ec552f82c9a98f0b8eb1207962572ea4e3150fcfa0b43979d08df6e3bfa3a1566ad235c14e1506df5ae09abaf122e",
+   "register": "rtmr3",
+   "result": {
+    "code": "agent_ready_missing",
+    "events": 2,
+    "placement": null,
+    "register_value": "110ec552f82c9a98f0b8eb1207962572ea4e3150fcfa0b43979d08df6e3bfa3a1566ad235c14e1506df5ae09abaf122e"
+   },
+   "why": "a placement before agent-ready"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6IjkyYmQzYzgwZGVhZGNlYTgwMjY4NzNhNDljM2IzZGI5NTA0ZjEwMWFkZjMzYWM3Y2ZmMjk1NzBhM2ZmMTQ0NDMiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "0505578b40dc080391d0bc4fc997b74975b790c403766264bb33a54fa4395229050084bd5326e20180a9ad15a89ddbb1",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "agent-key",
+   "quoted": "e90815494f27e2672e892cf68b2cf5f43cfe9f333ee6540485b72f092a3df70c7e4100f08c994ef584b2b9c209fecf5b",
+   "register": "rtmr3",
+   "result": {
+    "code": "agent_key_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "e90815494f27e2672e892cf68b2cf5f43cfe9f333ee6540485b72f092a3df70c7e4100f08c994ef584b2b9c209fecf5b"
+   },
+   "why": "agent-ready names another agent key than the evidence's"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImUxYTNjNWY3LTliMmQtNGM2ZS04ZjBhLTNiNWQ3ZjlhMWMyOCIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImU3ZTk1ZjE2ZjRmYTc4ODJlMmY4ODZhZDI0NWU5MzI0YjczOGI1NWI5NWZjZTdhMGQ5NjkxYTQzNGMzYjg5ZWEiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjozLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "8671d5062bb3cf2cfb3e3431cb4efdffceec8c77196940e14c8fbe85478487a5cc324b9fd320f414f1366c8efadcb55d",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJjb25maWdfaWQiOiJlMWEzYzVmNy05YjJkLTRjNmUtOGYwYS0zYjVkN2Y5YTFjMjgiLCJwbGFjZW1lbnRfZ2VuZXJhdGlvbiI6MywicmVhc29uIjoic3RvcCJ9",
+      "digest": "20442550ff536f305110f7a26d063972e2e69280510d7dde75ac4dee1ec27c1a10ea4d9a309d0638fa77cf54be7bc436",
+      "label": "chutes-runtime-events/v1/teardown"
+     },
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6IjkyYmQzYzgwZGVhZGNlYTgwMjY4NzNhNDljM2IzZGI5NTA0ZjEwMWFkZjMzYWM3Y2ZmMjk1NzBhM2ZmMTQ0NDMiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "0505578b40dc080391d0bc4fc997b74975b790c403766264bb33a54fa4395229050084bd5326e20180a9ad15a89ddbb1",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "last-agent-key",
+   "quoted": "671189e9bd79d88a0d779e2310ac6d2869fef6ad7e0802934c8d9b28ee940d415617872df1f2bac8435196c4db492d05",
+   "register": "rtmr3",
+   "result": {
+    "code": "agent_key_mismatch",
+    "events": 5,
+    "placement": null,
+    "register_value": "671189e9bd79d88a0d779e2310ac6d2869fef6ad7e0802934c8d9b28ee940d415617872df1f2bac8435196c4db492d05"
+   },
+   "why": "the last agent-ready names another agent key"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImUxYTNjNWY3LTliMmQtNGM2ZS04ZjBhLTNiNWQ3ZjlhMWMyOCIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImU3ZTk1ZjE2ZjRmYTc4ODJlMmY4ODZhZDI0NWU5MzI0YjczOGI1NWI5NWZjZTdhMGQ5NjkxYTQzNGMzYjg5ZWEiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjozLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "8671d5062bb3cf2cfb3e3431cb4efdffceec8c77196940e14c8fbe85478487a5cc324b9fd320f414f1366c8efadcb55d",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "placement-not-closed",
+   "quoted": "c3f69e080f1aa8c01275e07f954da2a503aa59fdfebb70767cd95492df6118cbde211dece2203ec183e09a62c8911988",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_not_closed",
+    "events": 3,
+    "placement": null,
+    "register_value": "c3f69e080f1aa8c01275e07f954da2a503aa59fdfebb70767cd95492df6118cbde211dece2203ec183e09a62c8911988"
+   },
+   "why": "a placement while another is open"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImUxYTNjNWY3LTliMmQtNGM2ZS04ZjBhLTNiNWQ3ZjlhMWMyOCIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImU3ZTk1ZjE2ZjRmYTc4ODJlMmY4ODZhZDI0NWU5MzI0YjczOGI1NWI5NWZjZTdhMGQ5NjkxYTQzNGMzYjg5ZWEiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjozLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "8671d5062bb3cf2cfb3e3431cb4efdffceec8c77196940e14c8fbe85478487a5cc324b9fd320f414f1366c8efadcb55d",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "placement-while-interrupted",
+   "quoted": "f6123ac492cfc437f360678bf4fce98d4d853841b44018228e45c6b93a28030d5b43d1b9f32f3cc0fb4c6beff47f7ed8",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_not_closed",
+    "events": 4,
+    "placement": null,
+    "register_value": "f6123ac492cfc437f360678bf4fce98d4d853841b44018228e45c6b93a28030d5b43d1b9f32f3cc0fb4c6beff47f7ed8"
+   },
+   "why": "a placement while a restart's interrupted placement is not torn down"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJraW5kIjoidm9sdW1lLWtleSIsInBhdGgiOiJrZXktdmF1bHQiLCJ2b2x1bWVfaWQiOiIzZjBjOWE1Mi02ZDFlLTRiN2EtOWMyZi04ZTVkMWE3YjRjNjAifQ==",
+      "digest": "4224061b26a89167e4f6154d6968627fc433e51226ad3d3225b73fa88b781dcf4930dcea206b6ef1b633008ee980ae00",
+      "label": "chutes-runtime-events/v1/key-release"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "key-release-idle",
+   "quoted": "9a7af60a67f56e47b0fe98e645d8387cb18513d4b3d48f2fa385d1d6f010159f7e0c67f54dca19453630d19d7f14bd80",
+   "register": "rtmr3",
+   "result": {
+    "code": "key_release_foreign",
+    "events": 2,
+    "placement": null,
+    "register_value": "9a7af60a67f56e47b0fe98e645d8387cb18513d4b3d48f2fa385d1d6f010159f7e0c67f54dca19453630d19d7f14bd80"
+   },
+   "why": "a key release with no open placement"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJraW5kIjoidm9sdW1lLWtleSIsInBhdGgiOiJrZXktdmF1bHQiLCJ2b2x1bWVfaWQiOiI5YTFjM2U1Zi03YjJkLTRmNmEtOGMwZS0yYjRkNmY4YTBjMzUifQ==",
+      "digest": "5b2ca2e18e1a586c74c70f4262247d021956b3fd515963e3bf36e09bb8e8312cdf2136c73b3d54ef615aa84954dbde88",
+      "label": "chutes-runtime-events/v1/key-release"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "key-release-other-volume",
+   "quoted": "e96afca8c81d3589f3ef044844166faecd2f5b577f38561ae6dab5e485be46733c6cd978f01c782aada0c0c8fd5646fa",
+   "register": "rtmr3",
+   "result": {
+    "code": "key_release_foreign",
+    "events": 3,
+    "placement": null,
+    "register_value": "e96afca8c81d3589f3ef044844166faecd2f5b577f38561ae6dab5e485be46733c6cd978f01c782aada0c0c8fd5646fa"
+   },
+   "why": "a key release for a volume the placement does not declare"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJraW5kIjoiaW1hZ2Uta2V5IiwicGF0aCI6ImtleS12YXVsdCIsInZvbHVtZV9pZCI6bnVsbH0=",
+      "digest": "41db30839c350f78be0b0e6f4f954540e43cf684bb038c60b9f4db4aeb0acb8a6ee5f9d3dbd2b755e8c524849b6078f0",
+      "label": "chutes-runtime-events/v1/key-release"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "key-release-image-key",
+   "quoted": "2ebbead242486ff3541a7ec14c8611fff8f1888e62b179df5499d211e071113c7ef8ef8efa2cbeee04ddf389d2904eb1",
+   "register": "rtmr3",
+   "result": {
+    "code": "key_release_foreign",
+    "events": 3,
+    "placement": null,
+    "register_value": "2ebbead242486ff3541a7ec14c8611fff8f1888e62b179df5499d211e071113c7ef8ef8efa2cbeee04ddf389d2904eb1"
+   },
+   "why": "an image key release for a placement with no image key"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJraW5kIjoidm9sdW1lLWtleSIsInBhdGgiOiJrZXktdmF1bHQiLCJ2b2x1bWVfaWQiOiIzZjBjOWE1Mi02ZDFlLTRiN2EtOWMyZi04ZTVkMWE3YjRjNjAifQ==",
+      "digest": "4224061b26a89167e4f6154d6968627fc433e51226ad3d3225b73fa88b781dcf4930dcea206b6ef1b633008ee980ae00",
+      "label": "chutes-runtime-events/v1/key-release"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "key-release-interrupted",
+   "quoted": "4dbbfb46c8790b68d35e9847aca3c2b43f06b28c8412d97bcd57af78532f894791d2557784000a8e2d1f14cb259a7c00",
+   "register": "rtmr3",
+   "result": {
+    "code": "key_release_foreign",
+    "events": 4,
+    "placement": null,
+    "register_value": "4dbbfb46c8790b68d35e9847aca3c2b43f06b28c8412d97bcd57af78532f894791d2557784000a8e2d1f14cb259a7c00"
+   },
+   "why": "a key release after a restart interrupted the placement"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJwbGFjZW1lbnRfZ2VuZXJhdGlvbiI6NCwicmVhc29uIjoic3RvcCJ9",
+      "digest": "be78325129a12412c65d858a7e750240eae9a418ff503da88d83112ecbc862cf0af88f05e9d35d7023635ac3ac1b6316",
+      "label": "chutes-runtime-events/v1/teardown"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "teardown-unmatched",
+   "quoted": "775ece29dd6404405cf6033e6564d28be16c75e795aef498212174eba85e5ce430ff128080806ba0d6d475955d405f09",
+   "register": "rtmr3",
+   "result": {
+    "code": "teardown_unmatched",
+    "events": 2,
+    "placement": null,
+    "register_value": "775ece29dd6404405cf6033e6564d28be16c75e795aef498212174eba85e5ce430ff128080806ba0d6d475955d405f09"
+   },
+   "why": "a teardown of no placement"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJwbGFjZW1lbnRfZ2VuZXJhdGlvbiI6NSwicmVhc29uIjoic3RvcCJ9",
+      "digest": "edf18a3149a25481ac6a9780e6aa8bc03b08430265b011daed5239d75a00e90b9522ff0d83f9a4c2b872ebd20da11087",
+      "label": "chutes-runtime-events/v1/teardown"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "teardown-other-generation",
+   "quoted": "2a28477fb159a428dc69722fef6ccbe60cf60d883d5f29731bc8329c2a734a0a84fbd64876d3a25151fe5dc9f9820d6d",
+   "register": "rtmr3",
+   "result": {
+    "code": "teardown_unmatched",
+    "events": 3,
+    "placement": null,
+    "register_value": "2a28477fb159a428dc69722fef6ccbe60cf60d883d5f29731bc8329c2a734a0a84fbd64876d3a25151fe5dc9f9820d6d"
+   },
+   "why": "a teardown of another placement generation"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "idle",
+   "quoted": "9cf5de0d62c8f083e68dd82106b70b67f66180c721837a4873430b13df52c5c53b27ff6c096e889a3287ac4bd69c9554",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_missing",
+    "events": 1,
+    "placement": null,
+    "register_value": "9cf5de0d62c8f083e68dd82106b70b67f66180c721837a4873430b13df52c5c53b27ff6c096e889a3287ac4bd69c9554"
+   },
+   "why": "no placement is open"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "interrupted",
+   "quoted": "1374dc6860f934598b1d1f57d916bfa0f9abd71d1591d99d6064b759a9edf55ea81000a3e157c56bb740e85cb0bc8265",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_missing",
+    "events": 3,
+    "placement": null,
+    "register_value": "1374dc6860f934598b1d1f57d916bfa0f9abd71d1591d99d6064b759a9edf55ea81000a3e157c56bb740e85cb0bc8265"
+   },
+   "why": "a restart interrupted the placement"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     },
+     {
+      "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJwbGFjZW1lbnRfZ2VuZXJhdGlvbiI6NCwicmVhc29uIjoic3RvcCJ9",
+      "digest": "be78325129a12412c65d858a7e750240eae9a418ff503da88d83112ecbc862cf0af88f05e9d35d7023635ac3ac1b6316",
+      "label": "chutes-runtime-events/v1/teardown"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "closed",
+   "quoted": "5ffb6f19ec1a2db3fdef02d099901c6ba3a872a309c2c2f86079a3b13e8a31493b1c484e7582a33921f9e73e23326ed9",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_missing",
+    "events": 3,
+    "placement": null,
+    "register_value": "5ffb6f19ec1a2db3fdef02d099901c6ba3a872a309c2c2f86079a3b13e8a31493b1c484e7582a33921f9e73e23326ed9"
+   },
+   "why": "the placement was torn down"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImUxYTNjNWY3LTliMmQtNGM2ZS04ZjBhLTNiNWQ3ZjlhMWMyOCIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImU3ZTk1ZjE2ZjRmYTc4ODJlMmY4ODZhZDI0NWU5MzI0YjczOGI1NWI5NWZjZTdhMGQ5NjkxYTQzNGMzYjg5ZWEiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjozLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "8671d5062bb3cf2cfb3e3431cb4efdffceec8c77196940e14c8fbe85478487a5cc324b9fd320f414f1366c8efadcb55d",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "earlier-placement-open",
+   "quoted": "60799f07e36d1a9fa359e710c425486d0f13cbc51e3627a09c02fb48d36169883ede05f70e3ab2145b43a4df7304c41b",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "60799f07e36d1a9fa359e710c425486d0f13cbc51e3627a09c02fb48d36169883ede05f70e3ab2145b43a4df7304c41b"
+   },
+   "why": "another placement is open"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "another-owner",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "other-owner",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39"
+   },
+   "why": "the placement is another account's"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "another-job",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "other-job",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39"
+   },
+   "why": "the placement is another job's"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "another-config",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "other-config",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39"
+   },
+   "why": "the placement is another launch's"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "another-server"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "other-server",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39"
+   },
+   "why": "the placement names another server"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 3,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "other-enrollment",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39"
+   },
+   "why": "another enrollment generation"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 5,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "other-placement-generation",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39"
+   },
+   "why": "another placement generation"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "other-image",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39"
+   },
+   "why": "another container image"
+  },
+  {
+   "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+   "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+   "expected": {
+    "placement": {
+     "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+     "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+     "enrollment_generation": 2,
+     "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+     "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+     "placement_generation": 4,
+     "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+    },
+    "volume_id": "9a1c3e5f-7b2d-4f6a-8c0e-2b4d6f8a0c35"
+   },
+   "log": {
+    "algorithm": "sha384",
+    "baseline": "0f49874b631c04afc885fbddfaa3befe10f27b1bf0fbd3d4be6fc6c04792e947b86724af15c31ca43b82d57104c5e4e4",
+    "events": [
+     {
+      "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+      "digest": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef",
+      "label": "chutes-runtime-events/v1/agent-ready"
+     },
+     {
+      "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+      "digest": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee",
+      "label": "chutes-runtime-events/v1/placement"
+     }
+    ],
+    "register": "rtmr3",
+    "schema": "chutes-runtime-events/v1/event-log"
+   },
+   "name": "other-volume",
+   "quoted": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39",
+   "register": "rtmr3",
+   "result": {
+    "code": "placement_mismatch",
+    "events": 2,
+    "placement": null,
+    "register_value": "ce83188292a74085e3b65b2da85b47daa1c29169ce5909604902e6fa661d2b05ecfdde94ba9a3f3b3950a9f42e62fa39"
+   },
+   "why": "a volume the placement does not declare"
+  }
+ ],
+ "events": {
+  "agent-ready": {
+   "body": {
+    "agent_spki_sha256": "96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8",
+    "boot_id": "0b6d3c1e-5f2a-4c8e-9a71-2d4f6b8e0c13",
+    "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+   },
+   "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6Ijk2YWIzOTU2ZWE3YjM5NmE0ZjQwZGJlMzhiYzI5Y2FlNjkzZDIyOGY4N2NkNDFhMjZiMTBlYzljMmJlMGUzZDgiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+   "canonical": "{\"agent_spki_sha256\":\"96ab3956ea7b396a4f40dbe38bc29cae693d228f87cd41a26b10ec9c2be0e3d8\",\"boot_id\":\"0b6d3c1e-5f2a-4c8e-9a71-2d4f6b8e0c13\",\"server_id\":\"5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24\"}",
+   "label": "chutes-runtime-events/v1/agent-ready",
+   "sha256": "c4ded0276c3e74214661e9739dbd5d3a7358d02d55f4aca2cb76101b458346f4",
+   "sha384": "222e12c272c6f6cd5db2f7ead2cd9bd0017e30d1105049dec303aa53daa476cb51c458bdf49f3ff537b9a65d376432ef"
+  },
+  "agent-ready-other-key": {
+   "body": {
+    "agent_spki_sha256": "92bd3c80deadcea8026873a49c3b3db9504f101adf33ac7cff29570a3ff14443",
+    "boot_id": "0b6d3c1e-5f2a-4c8e-9a71-2d4f6b8e0c13",
+    "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24"
+   },
+   "body_b64": "eyJhZ2VudF9zcGtpX3NoYTI1NiI6IjkyYmQzYzgwZGVhZGNlYTgwMjY4NzNhNDljM2IzZGI5NTA0ZjEwMWFkZjMzYWM3Y2ZmMjk1NzBhM2ZmMTQ0NDMiLCJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwic2VydmVyX2lkIjoiNWU3YTljMWItM2QyZi00YTZlLThiMGMtMWYzZTVhN2M5ZDI0In0=",
+   "canonical": "{\"agent_spki_sha256\":\"92bd3c80deadcea8026873a49c3b3db9504f101adf33ac7cff29570a3ff14443\",\"boot_id\":\"0b6d3c1e-5f2a-4c8e-9a71-2d4f6b8e0c13\",\"server_id\":\"5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24\"}",
+   "label": "chutes-runtime-events/v1/agent-ready",
+   "sha256": "4a3d309f2fd636771ad7a2c019288abdbb3b1f924c5e0e7bda0f1a79811c3593",
+   "sha384": "0505578b40dc080391d0bc4fc997b74975b790c403766264bb33a54fa4395229050084bd5326e20180a9ad15a89ddbb1"
+  },
+  "guest-ops": {
+   "body": {
+    "boot_id": "0b6d3c1e-5f2a-4c8e-9a71-2d4f6b8e0c13",
+    "enrollment_generation": 2,
+    "jti_sha256": "699b8f3fb9970aed6051a420ece426052163f94c036d192849dcedb985366988",
+    "secrets": false,
+    "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24",
+    "ssh_key_sha256": "5a12539f5f54e663a85cde4a85e6057a576b6c0696150d69b47ecff87995a53d"
+   },
+   "body_b64": "eyJib290X2lkIjoiMGI2ZDNjMWUtNWYyYS00YzhlLTlhNzEtMmQ0ZjZiOGUwYzEzIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJqdGlfc2hhMjU2IjoiNjk5YjhmM2ZiOTk3MGFlZDYwNTFhNDIwZWNlNDI2MDUyMTYzZjk0YzAzNmQxOTI4NDlkY2VkYjk4NTM2Njk4OCIsInNlY3JldHMiOmZhbHNlLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzc2hfa2V5X3NoYTI1NiI6IjVhMTI1MzlmNWY1NGU2NjNhODVjZGU0YTg1ZTYwNTdhNTc2YjZjMDY5NjE1MGQ2OWI0N2VjZmY4Nzk5NWE1M2QifQ==",
+   "canonical": "{\"boot_id\":\"0b6d3c1e-5f2a-4c8e-9a71-2d4f6b8e0c13\",\"enrollment_generation\":2,\"jti_sha256\":\"699b8f3fb9970aed6051a420ece426052163f94c036d192849dcedb985366988\",\"secrets\":false,\"server_id\":\"5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24\",\"ssh_key_sha256\":\"5a12539f5f54e663a85cde4a85e6057a576b6c0696150d69b47ecff87995a53d\"}",
+   "label": "chutes-runtime-events/v1/guest-ops",
+   "sha256": "21d9d30cd5075526823a6c725277fe399f864597590d2c8c21e75568d0a5d80b",
+   "sha384": "4527927a50cb5a259e6883153ff6a2fbcea44b49a35fb3e9e4883de682a82e25c59b8e1f326c3893a142662c82535bd2"
+  },
+  "key-release-image": {
+   "body": {
+    "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+    "kind": "image-key",
+    "path": "key-vault",
+    "volume_id": null
+   },
+   "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJraW5kIjoiaW1hZ2Uta2V5IiwicGF0aCI6ImtleS12YXVsdCIsInZvbHVtZV9pZCI6bnVsbH0=",
+   "canonical": "{\"config_id\":\"c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17\",\"kind\":\"image-key\",\"path\":\"key-vault\",\"volume_id\":null}",
+   "label": "chutes-runtime-events/v1/key-release",
+   "sha256": "7495624ace47435fdfd364b3430bce3441d7e13a6d08cec1c929dd2e9ccea977",
+   "sha384": "41db30839c350f78be0b0e6f4f954540e43cf684bb038c60b9f4db4aeb0acb8a6ee5f9d3dbd2b755e8c524849b6078f0"
+  },
+  "key-release-other-volume": {
+   "body": {
+    "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+    "kind": "volume-key",
+    "path": "key-vault",
+    "volume_id": "9a1c3e5f-7b2d-4f6a-8c0e-2b4d6f8a0c35"
+   },
+   "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJraW5kIjoidm9sdW1lLWtleSIsInBhdGgiOiJrZXktdmF1bHQiLCJ2b2x1bWVfaWQiOiI5YTFjM2U1Zi03YjJkLTRmNmEtOGMwZS0yYjRkNmY4YTBjMzUifQ==",
+   "canonical": "{\"config_id\":\"c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17\",\"kind\":\"volume-key\",\"path\":\"key-vault\",\"volume_id\":\"9a1c3e5f-7b2d-4f6a-8c0e-2b4d6f8a0c35\"}",
+   "label": "chutes-runtime-events/v1/key-release",
+   "sha256": "febc2c95d52546af25357210cb08b8eb8220510cde1a12c740b356d3e810e721",
+   "sha384": "5b2ca2e18e1a586c74c70f4262247d021956b3fd515963e3bf36e09bb8e8312cdf2136c73b3d54ef615aa84954dbde88"
+  },
+  "key-release-volume": {
+   "body": {
+    "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+    "kind": "volume-key",
+    "path": "key-vault",
+    "volume_id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60"
+   },
+   "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJraW5kIjoidm9sdW1lLWtleSIsInBhdGgiOiJrZXktdmF1bHQiLCJ2b2x1bWVfaWQiOiIzZjBjOWE1Mi02ZDFlLTRiN2EtOWMyZi04ZTVkMWE3YjRjNjAifQ==",
+   "canonical": "{\"config_id\":\"c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17\",\"kind\":\"volume-key\",\"path\":\"key-vault\",\"volume_id\":\"3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60\"}",
+   "label": "chutes-runtime-events/v1/key-release",
+   "sha256": "2d155483e66c31ef2023469392d73ced4f12ba3a91e55a15a746182048e19f28",
+   "sha384": "4224061b26a89167e4f6154d6968627fc433e51226ad3d3225b73fa88b781dcf4930dcea206b6ef1b633008ee980ae00"
+  },
+  "placement": {
+   "body": {
+    "chute_id": "a2c4e6f8-0b1d-4f3a-9c5e-7d9f1b3a5c46",
+    "code_sha256": "ad8b05b9ed18725fd54b878f2120b42bbab7ce4893cce51ec919bc33c59c8689",
+    "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+    "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+    "container_repository": "vector/image",
+    "enrollment_generation": 2,
+    "image_key": null,
+    "isolation": {
+     "container_root": false,
+     "endpoint_callers_sha256": null,
+     "isolated_netuid": null,
+     "ssh_enabled": true
+    },
+    "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+    "launch_token_sha256": "a392a8770707ed65b94f7e331c6b0ea365abd49508ad5b7d0e0776c29a4fb503",
+    "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+    "placement_generation": 4,
+    "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24",
+    "storage_mode": "member_volume",
+    "volumes": [
+     {
+      "custody": "chutes_vault",
+      "id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60",
+      "kind": "member"
+     }
+    ]
+   },
+   "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImM0ZjJhOGU2LTFiM2QtNGU1Zi1hN2M5LTBkMmU0ZjZhOGIxNyIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImEzOTJhODc3MDcwN2VkNjViOTRmN2UzMzFjNmIwZWEzNjVhYmQ0OTUwOGFkNWI3ZDBlMDc3NmMyOWE0ZmI1MDMiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjo0LCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+   "canonical": "{\"chute_id\":\"a2c4e6f8-0b1d-4f3a-9c5e-7d9f1b3a5c46\",\"code_sha256\":\"ad8b05b9ed18725fd54b878f2120b42bbab7ce4893cce51ec919bc33c59c8689\",\"config_id\":\"c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17\",\"container_manifest_digest\":\"sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599\",\"container_repository\":\"vector/image\",\"enrollment_generation\":2,\"image_key\":null,\"isolation\":{\"container_root\":false,\"endpoint_callers_sha256\":null,\"isolated_netuid\":null,\"ssh_enabled\":true},\"job_id\":\"f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39\",\"launch_token_sha256\":\"a392a8770707ed65b94f7e331c6b0ea365abd49508ad5b7d0e0776c29a4fb503\",\"owner\":\"b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e\",\"placement_generation\":4,\"server_id\":\"5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24\",\"storage_mode\":\"member_volume\",\"volumes\":[{\"custody\":\"chutes_vault\",\"id\":\"3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60\",\"kind\":\"member\"}]}",
+   "label": "chutes-runtime-events/v1/placement",
+   "sha256": "db9c034c84cbda12917e68c7485d31c6792c411a9830cfeb4f9f726f05e61396",
+   "sha384": "1b31599b04645bf18befb7c3c109e653133b959ae3b79a23768d00b72c691d065fe864533be78fb50c3656ef40abddee"
+  },
+  "placement-earlier": {
+   "body": {
+    "chute_id": "a2c4e6f8-0b1d-4f3a-9c5e-7d9f1b3a5c46",
+    "code_sha256": "ad8b05b9ed18725fd54b878f2120b42bbab7ce4893cce51ec919bc33c59c8689",
+    "config_id": "e1a3c5f7-9b2d-4c6e-8f0a-3b5d7f9a1c28",
+    "container_manifest_digest": "sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599",
+    "container_repository": "vector/image",
+    "enrollment_generation": 2,
+    "image_key": null,
+    "isolation": {
+     "container_root": false,
+     "endpoint_callers_sha256": null,
+     "isolated_netuid": null,
+     "ssh_enabled": true
+    },
+    "job_id": "f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39",
+    "launch_token_sha256": "e7e95f16f4fa7882e2f886ad245e9324b738b55b95fce7a0d9691a434c3b89ea",
+    "owner": "b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e",
+    "placement_generation": 3,
+    "server_id": "5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24",
+    "storage_mode": "member_volume",
+    "volumes": [
+     {
+      "custody": "chutes_vault",
+      "id": "3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60",
+      "kind": "member"
+     }
+    ]
+   },
+   "body_b64": "eyJjaHV0ZV9pZCI6ImEyYzRlNmY4LTBiMWQtNGYzYS05YzVlLTdkOWYxYjNhNWM0NiIsImNvZGVfc2hhMjU2IjoiYWQ4YjA1YjllZDE4NzI1ZmQ1NGI4NzhmMjEyMGI0MmJiYWI3Y2U0ODkzY2NlNTFlYzkxOWJjMzNjNTljODY4OSIsImNvbmZpZ19pZCI6ImUxYTNjNWY3LTliMmQtNGM2ZS04ZjBhLTNiNWQ3ZjlhMWMyOCIsImNvbnRhaW5lcl9tYW5pZmVzdF9kaWdlc3QiOiJzaGEyNTY6MzQwNTZkNzQ3MWMzYmMwNDg5NWQ5M2EyNjhiNzEzNWU1NTg5NTIzYzI2Njg1ZjE4NTNkYzM5MGViNDAzNTU5OSIsImNvbnRhaW5lcl9yZXBvc2l0b3J5IjoidmVjdG9yL2ltYWdlIiwiZW5yb2xsbWVudF9nZW5lcmF0aW9uIjoyLCJpbWFnZV9rZXkiOm51bGwsImlzb2xhdGlvbiI6eyJjb250YWluZXJfcm9vdCI6ZmFsc2UsImVuZHBvaW50X2NhbGxlcnNfc2hhMjU2IjpudWxsLCJpc29sYXRlZF9uZXR1aWQiOm51bGwsInNzaF9lbmFibGVkIjp0cnVlfSwiam9iX2lkIjoiZjdkOWIxYTMtNWMyZS00YThmLTllMGItNGM2ZDhmMGEyZTM5IiwibGF1bmNoX3Rva2VuX3NoYTI1NiI6ImU3ZTk1ZjE2ZjRmYTc4ODJlMmY4ODZhZDI0NWU5MzI0YjczOGI1NWI5NWZjZTdhMGQ5NjkxYTQzNGMzYjg5ZWEiLCJvd25lciI6ImI4ZTRkMWMyLTdhM2YtNGU1Yi05ZDZjLTBmMWEyYjNjNGQ1ZSIsInBsYWNlbWVudF9nZW5lcmF0aW9uIjozLCJzZXJ2ZXJfaWQiOiI1ZTdhOWMxYi0zZDJmLTRhNmUtOGIwYy0xZjNlNWE3YzlkMjQiLCJzdG9yYWdlX21vZGUiOiJtZW1iZXJfdm9sdW1lIiwidm9sdW1lcyI6W3siY3VzdG9keSI6ImNodXRlc192YXVsdCIsImlkIjoiM2YwYzlhNTItNmQxZS00YjdhLTljMmYtOGU1ZDFhN2I0YzYwIiwia2luZCI6Im1lbWJlciJ9XX0=",
+   "canonical": "{\"chute_id\":\"a2c4e6f8-0b1d-4f3a-9c5e-7d9f1b3a5c46\",\"code_sha256\":\"ad8b05b9ed18725fd54b878f2120b42bbab7ce4893cce51ec919bc33c59c8689\",\"config_id\":\"e1a3c5f7-9b2d-4c6e-8f0a-3b5d7f9a1c28\",\"container_manifest_digest\":\"sha256:34056d7471c3bc04895d93a268b7135e5589523c26685f1853dc390eb4035599\",\"container_repository\":\"vector/image\",\"enrollment_generation\":2,\"image_key\":null,\"isolation\":{\"container_root\":false,\"endpoint_callers_sha256\":null,\"isolated_netuid\":null,\"ssh_enabled\":true},\"job_id\":\"f7d9b1a3-5c2e-4a8f-9e0b-4c6d8f0a2e39\",\"launch_token_sha256\":\"e7e95f16f4fa7882e2f886ad245e9324b738b55b95fce7a0d9691a434c3b89ea\",\"owner\":\"b8e4d1c2-7a3f-4e5b-9d6c-0f1a2b3c4d5e\",\"placement_generation\":3,\"server_id\":\"5e7a9c1b-3d2f-4a6e-8b0c-1f3e5a7c9d24\",\"storage_mode\":\"member_volume\",\"volumes\":[{\"custody\":\"chutes_vault\",\"id\":\"3f0c9a52-6d1e-4b7a-9c2f-8e5d1a7b4c60\",\"kind\":\"member\"}]}",
+   "label": "chutes-runtime-events/v1/placement",
+   "sha256": "82f666613e93c59301a0f9a6fd2b94b3772714d2ba2dc88eecc8be6e9cd01ce3",
+   "sha384": "8671d5062bb3cf2cfb3e3431cb4efdffceec8c77196940e14c8fbe85478487a5cc324b9fd320f414f1366c8efadcb55d"
+  },
+  "teardown-earlier-restart": {
+   "body": {
+    "config_id": "e1a3c5f7-9b2d-4c6e-8f0a-3b5d7f9a1c28",
+    "placement_generation": 3,
+    "reason": "restart"
+   },
+   "body_b64": "eyJjb25maWdfaWQiOiJlMWEzYzVmNy05YjJkLTRjNmUtOGYwYS0zYjVkN2Y5YTFjMjgiLCJwbGFjZW1lbnRfZ2VuZXJhdGlvbiI6MywicmVhc29uIjoicmVzdGFydCJ9",
+   "canonical": "{\"config_id\":\"e1a3c5f7-9b2d-4c6e-8f0a-3b5d7f9a1c28\",\"placement_generation\":3,\"reason\":\"restart\"}",
+   "label": "chutes-runtime-events/v1/teardown",
+   "sha256": "b4eb6bbf1ab862f1f2e499b44b8a89455f424197dec729078942b3729ce6edde",
+   "sha384": "6e3cda5c3c1a49ffe14fb6999fc3514821ec3b68c7629da216479859f6f6d52d52a338ea8f5e65afb1a8e1f1daf3b901"
+  },
+  "teardown-earlier-stop": {
+   "body": {
+    "config_id": "e1a3c5f7-9b2d-4c6e-8f0a-3b5d7f9a1c28",
+    "placement_generation": 3,
+    "reason": "stop"
+   },
+   "body_b64": "eyJjb25maWdfaWQiOiJlMWEzYzVmNy05YjJkLTRjNmUtOGYwYS0zYjVkN2Y5YTFjMjgiLCJwbGFjZW1lbnRfZ2VuZXJhdGlvbiI6MywicmVhc29uIjoic3RvcCJ9",
+   "canonical": "{\"config_id\":\"e1a3c5f7-9b2d-4c6e-8f0a-3b5d7f9a1c28\",\"placement_generation\":3,\"reason\":\"stop\"}",
+   "label": "chutes-runtime-events/v1/teardown",
+   "sha256": "da484cc595d5da9a0fb35397c9e134c2a50c2ae8ab0e499c786c115c45300d52",
+   "sha384": "20442550ff536f305110f7a26d063972e2e69280510d7dde75ac4dee1ec27c1a10ea4d9a309d0638fa77cf54be7bc436"
+  },
+  "teardown-other-generation": {
+   "body": {
+    "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+    "placement_generation": 5,
+    "reason": "stop"
+   },
+   "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJwbGFjZW1lbnRfZ2VuZXJhdGlvbiI6NSwicmVhc29uIjoic3RvcCJ9",
+   "canonical": "{\"config_id\":\"c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17\",\"placement_generation\":5,\"reason\":\"stop\"}",
+   "label": "chutes-runtime-events/v1/teardown",
+   "sha256": "9ededcb3a275f6d865a8723a1737c857f1b98d165656cc281a9b2c4b5ac833cb",
+   "sha384": "edf18a3149a25481ac6a9780e6aa8bc03b08430265b011daed5239d75a00e90b9522ff0d83f9a4c2b872ebd20da11087"
+  },
+  "teardown-stop": {
+   "body": {
+    "config_id": "c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17",
+    "placement_generation": 4,
+    "reason": "stop"
+   },
+   "body_b64": "eyJjb25maWdfaWQiOiJjNGYyYThlNi0xYjNkLTRlNWYtYTdjOS0wZDJlNGY2YThiMTciLCJwbGFjZW1lbnRfZ2VuZXJhdGlvbiI6NCwicmVhc29uIjoic3RvcCJ9",
+   "canonical": "{\"config_id\":\"c4f2a8e6-1b3d-4e5f-a7c9-0d2e4f6a8b17\",\"placement_generation\":4,\"reason\":\"stop\"}",
+   "label": "chutes-runtime-events/v1/teardown",
+   "sha256": "c5e4f1179ad4ec2dab79badb6027aac04f7891572d0614d99aecf60473d488af",
+   "sha384": "be78325129a12412c65d858a7e750240eae9a418ff503da88d83112ecbc862cf0af88f05e9d35d7023635ac3ac1b6316"
+  }
+ },
+ "note": "generated by tests/fixtures/generate_runtime_events_vectors.py; a case's verdict is the first refusal of parse_log, require_replay, evaluate(agent_spki_sha256) and check_placement(expected), or null",
+ "protocol": "chutes-runtime-events/v1",
+ "schema": "chutes-runtime-events-vectors/v1"
+}

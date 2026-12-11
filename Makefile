@@ -1,5 +1,6 @@
 # make test   the unit tests from the hash-locked requirements (a skipped test fails the run), the
-#             approval vectors against their generator, and the vendored-sources check
+#             approval and runtime-events vectors against their generators, and the vendored-sources
+#             check
 # make image  the key service image of ENV (default vms) from COMMIT (default HEAD), in OUT/image
 # make repro  the same image built twice without cache; the two digests must be equal
 PYTHON ?= python3
@@ -19,6 +20,7 @@ test: venv
 	$(VENV)/bin/python -m pytest -p no:cacheprovider -q tests/tooling --junitxml=$(OUT)/tooling.xml
 	$(VENV)/bin/python scripts/no_skips.py $(OUT)/tooling.xml
 	$(VENV)/bin/python tests/fixtures/generate_volume_approval_vectors.py --check
+	$(VENV)/bin/python tests/fixtures/generate_runtime_events_vectors.py --check
 	$(PYTHON) scripts/vendored.py check
 
 venv: $(VENV)/.installed

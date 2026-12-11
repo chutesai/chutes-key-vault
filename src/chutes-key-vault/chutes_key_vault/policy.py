@@ -43,7 +43,10 @@ and its earlier records stay current for blobs of that binding.
 5. The evidence: the quote binds ``report_data_nonce("luks", nonce, sha256(context)) ||
    context.attested_spki_sha256`` and verifies against an entry of the current signed catalog
    flagged ``volume_key_release`` (``evidence.verify``; ``firmware_floor`` entries through the
-   endorsed-firmware substitution).
+   endorsed-firmware substitution). For an entry that records runtime events, the guest's event
+   log replays to the quoted register, keeps the protocol's rules, and holds open the placement
+   this release is for: the context's config, server, job, generations and image digest, the
+   blob's owner, and this volume (``runtime_events_policy``).
 6. The answer: K sealed to ``recipient_key`` (``seal_envelope``, kind ``release``), a service
    signature over ``{envelope_sha256, context_sha256, volume_id, kid, approval_sha256}`` (for a
    version 2 context also ``approval_key``), and the approval echoed (the validator cannot alter
@@ -66,6 +69,7 @@ from chutes_key_vault import approval as approval_mod
 from chutes_key_vault import claim as claim_mod
 from chutes_key_vault import crypto
 from chutes_key_vault import evidence as evidence_mod
+from chutes_key_vault import runtime_events_policy as events_mod
 from chutes_key_vault.catalog import CatalogStore, CatalogUnavailable
 from chutes_key_vault.firmware import FirmwareIndex
 from chutes_key_vault.store import ApprovalStore, ApprovalStoreUnavailable
@@ -438,6 +442,7 @@ class ReleaseService:
                 container_projects=self.container_projects,
                 now=None if now is None else int(now),
                 firmware=self.firmware,
+                expected=events_mod.expectation(context, owner_id),
             )
         except evidence_mod.EvidenceRefused as exc:
             raise Refused(409, exc.code, exc.detail) from exc

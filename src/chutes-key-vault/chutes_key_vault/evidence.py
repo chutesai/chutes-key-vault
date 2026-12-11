@@ -24,6 +24,14 @@ Google-endorsed firmware values the guest's own MRTD/RTMR0 or MEASUREMENT select
 (``firmware.effective_document``); when no entry admits the evidence and a floor refused it, the
 floor's code is the answer (``firmware_denied``, ``firmware_below_floor``,
 ``firmware_vcpu_mismatch``, ``firmware_unendorsed``), otherwise ``measurement_not_listed``.
+
+An entry whose signed manifest names runtime events (``runtime_events_policy``) requires the
+guest's event log, ``runtime_events``: on TDX the entry's RTMR3 is the boot-time value, the other
+registers are compared as pinned, and the quoted RTMR3 must be that value extended by the log; on
+SEV-SNP the log must replay over zero to PCR15 of the verified vTPM quote. Either way the log's
+rules and its open placement must hold for this release. When no entry admits the evidence and
+the log refused it for an entry whose other measurements matched, the protocol's code is the
+answer (``event_log_missing``, ``guest_ops_seen``, ``placement_mismatch``, ...).
 """
 
 from __future__ import annotations
@@ -37,7 +45,9 @@ from typing import Optional
 
 from chutes_key_vault import firmware as firmware_mod
 from chutes_key_vault import container_firmware as cf
+from chutes_key_vault import runtime_events_policy as events_mod
 from chutes_key_vault.catalog import ReleaseEntry
+from chutes_guest_common import runtime_events as rt
 
 
 class EvidenceRefused(ValueError):
@@ -66,6 +76,7 @@ EVIDENCE_KEYS = frozenset(
         "vtpm_quote",
         "model_a_identity",
         "gcp_identity",
+        "runtime_events",
     }
 )
 MAX_QUOTE_BYTES = 64 * 1024
@@ -85,15 +96,26 @@ def _b64(value, what: str, maximum: int = MAX_QUOTE_BYTES) -> bytes:
 
 @dataclass
 class _Admitted:
-    """The entries of one TEE type, each as an effective manifest, and what the floor said."""
+    """The entries of one TEE type, each as ``(entry, effective manifest, how, records runtime
+    events)``, what the floor said, and the first refusal of a runtime event log."""
 
     manifests: list
     floor_code: Optional[str] = None
     unavailable: Optional[str] = None
+    events_refusal: Optional[rt.RuntimeEventsRefused] = None
+
+    def refuse_events(self, refused: rt.RuntimeEventsRefused) -> None:
+        if self.events_refusal is None:
+            self.events_refusal = refused
 
     def refusal(self, default_detail: str):
         if self.unavailable is not None:
             return EvidenceUnavailable(self.unavailable)
+        if self.events_refusal is not None:
+            return EvidenceRefused(
+                self.events_refusal.code,
+                f"runtime events: {self.events_refusal.detail}",
+            )
         if self.floor_code is not None:
             return EvidenceRefused(
                 self.floor_code,
@@ -111,6 +133,10 @@ def _admitted(entries, tee_type, *, value, observed_rtmr0, firmware, now) -> _Ad
     for entry in entries:
         document = entry.document
         if document.get("tee_type") != tee_type:
+            continue
+        try:
+            records_events = events_mod.required(document)
+        except ValueError:
             continue
         how = "literal"
         if cf.FLOOR_KEY in document:
@@ -137,7 +163,7 @@ def _admitted(entries, tee_type, *, value, observed_rtmr0, firmware, now) -> _Ad
             effective = document
         try:
             result.manifests.append(
-                (entry, MeasurementManifest.model_validate(effective), how)
+                (entry, MeasurementManifest.model_validate(effective), how, records_events)
             )
         except ValueError:
             continue
@@ -150,6 +176,9 @@ def check_shape(evidence) -> None:
         raise EvidenceRefused("evidence_invalid", "the evidence has unknown fields")
     if evidence.get("tee_type") not in {"tdx", "sev-snp"}:
         raise EvidenceRefused("evidence_invalid", "tee_type is not tdx or sev-snp")
+    log = evidence.get("runtime_events")
+    if log is not None and not isinstance(log, dict):
+        raise EvidenceRefused("evidence_invalid", "runtime_events is not an event log")
 
 
 async def verify(
@@ -162,7 +191,10 @@ async def verify(
     container_projects: frozenset,
     now: Optional[int] = None,
     firmware: Optional[firmware_mod.FirmwareIndex] = None,
+    expected: Optional[events_mod.Expected] = None,
 ) -> Admission:
+    """``expected``: the placement the guest's runtime event log must hold open for an entry
+    that records runtime events (None: such an entry admits nothing)."""
     check_shape(evidence)
     if evidence["tee_type"] == "tdx":
         return await _verify_tdx(
@@ -174,6 +206,7 @@ async def verify(
             container_projects=container_projects,
             now=now,
             firmware=firmware,
+            expected=expected,
         )
     return await _verify_snp(
         evidence,
@@ -183,7 +216,32 @@ async def verify(
         container_projects=container_projects,
         now=now,
         firmware=firmware,
+        expected=expected,
     )
+
+
+def _tdx_admits(manifest, records_events, measured, evidence, *, spki_sha256, expected, admitted):
+    """Whether a TDX entry admits the quoted registers. Without runtime events every register is
+    the pinned one; with them RTMR3 must be the pinned boot-time value extended by the guest's
+    log, which must also keep the rules and hold this release's placement open."""
+    if not records_events:
+        return manifest.measurements.matches(measured)
+    booted = manifest.measurements.model_copy(update={"rtmr3": measured["rtmr3"]})
+    if not booted.matches(measured):
+        return False
+    try:
+        events_mod.verify(
+            evidence.get("runtime_events"),
+            register=events_mod.TDX_REGISTER,
+            baseline=manifest.measurements.rtmr3.lower(),
+            quoted=measured["rtmr3"],
+            agent_spki_sha256=spki_sha256,
+            expected=expected,
+        )
+    except rt.RuntimeEventsRefused as refused:
+        admitted.refuse_events(refused)
+        return False
+    return True
 
 
 async def _verify_tdx(
@@ -196,6 +254,7 @@ async def _verify_tdx(
     container_projects,
     now,
     firmware,
+    expected,
 ):
     from chutes_attest import gcp_tdx_provenance
     from chutes_attest.model_a_identity import (
@@ -235,8 +294,16 @@ async def _verify_tdx(
     )
     candidates = [
         (e, m, how)
-        for e, m, how in admitted.manifests
-        if m.measurements.matches(measured)
+        for e, m, how, records_events in admitted.manifests
+        if _tdx_admits(
+            m,
+            records_events,
+            measured,
+            evidence,
+            spki_sha256=spki_sha256,
+            expected=expected,
+            admitted=admitted,
+        )
     ]
     if not candidates:
         raise admitted.refusal(
@@ -319,7 +386,7 @@ async def _verify_tdx(
 
 
 async def _verify_snp(
-    evidence, *, slot, spki_sha256, entries, container_projects, now, firmware
+    evidence, *, slot, spki_sha256, entries, container_projects, now, firmware, expected
 ):
     from chutes_attest.gcp_vtpm import verify_vtpm_quote
     from chutes_attest.snp_quote import parse_snp_report
@@ -381,7 +448,7 @@ async def _verify_snp(
         firmware=firmware,
         now=now,
     )
-    for entry, manifest, how in admitted.manifests:
+    for entry, manifest, how, records_events in admitted.manifests:
         model = manifest.snp.processor_model
         if not snp_report_names_model(parsed, model):
             continue
@@ -440,16 +507,31 @@ async def _verify_snp(
             raise EvidenceRefused(
                 "provider_refused", "vTPM refused: " + "; ".join(vt.errors)[:400]
             )
-        if all(
+        if not all(
             vt.pcrs.get(str(int(k)), "").upper() == v.upper()
             for k, v in manifest.snp.vtpm_pcrs.items()
         ):
-            return Admission(
-                entry=entry.name,
-                tee_type="sev-snp",
-                detail=f"AMD {model}; instance {identity['project_number']}/{identity['zone']}/"
-                f"{identity['instance_id']}; firmware {how}",
-            )
+            continue
+        if records_events:
+            # The log replays over zero to PCR15 of the verified vTPM quote.
+            try:
+                events_mod.verify(
+                    evidence.get("runtime_events"),
+                    register=events_mod.SNP_REGISTER,
+                    baseline=rt.default_baseline(events_mod.SNP_REGISTER),
+                    quoted=vt.pcrs.get("15"),
+                    agent_spki_sha256=spki_sha256,
+                    expected=expected,
+                )
+            except rt.RuntimeEventsRefused as refused:
+                admitted.refuse_events(refused)
+                continue
+        return Admission(
+            entry=entry.name,
+            tee_type="sev-snp",
+            detail=f"AMD {model}; instance {identity['project_number']}/{identity['zone']}/"
+            f"{identity['instance_id']}; firmware {how}",
+        )
     raise admitted.refusal(
         "the report and vTPM PCRs are not those of any catalog entry that releases volume keys"
     )

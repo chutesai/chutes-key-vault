@@ -45,6 +45,13 @@ The service works with Chutes components outside this repository:
   before it is used, and a restarted replica loads the newest record before it releases anything.
 - On AMD SEV-SNP on Google Cloud, the SEV-SNP report measures Google's firmware; the guest image is
   identified by the PCRs of Google's virtual TPM, whose quote the service verifies.
+- For a guest image whose trust catalog entry records runtime events (`chutes-runtime-events/v1`),
+  the guest's event log must replay to the runtime register in its evidence (RTMR3 on Intel TDX,
+  the virtual TPM's PCR15 on AMD SEV-SNP on Google Cloud), record no operator login to the guest
+  since it booted, and hold open the placement the key is for, recorded before any key: the
+  machine, the launch, the job, the volume's owner, the container image and the volume. An entry
+  without runtime events is compared as before; an entry with them releases nothing without the
+  log.
 
 Only the validator can create volume keys and record approvals: those requests carry a claim
 signed with the validator's launch key, which the service's configuration names.
@@ -63,10 +70,10 @@ The service does not:
 
 | | |
 |---|---|
-| Version | 0.2.0, tag `v0.2.0` |
-| Source commit | The commit tagged `v0.2.0`, which holds this file |
-| Image digest | `sha256:996f722d7ed684bd7b79de7ba57de062f6404e0cb61c33af68feec95b666111c` |
-| `SOURCE_DATE_EPOCH` | 1796691600, the time of the commit tagged `v0.2.0` |
+| Version | 0.3.0, tag `v0.3.0` |
+| Source commit | The commit tagged `v0.3.0`, which holds this file |
+| Image digest | `sha256:eec825eb57c7d9099fb067a920f761faae1d2feb9ebbbddd71f000c9187cb902` |
+| `SOURCE_DATE_EPOCH` | 1796950800, the time of the commit tagged `v0.3.0` |
 | Service key | kid `006ffaac89d77160`, Ed25519 `MGtyRgWshFXddJTMff1kz_0JHReJbE3hJzPc3loOd9g` (raw key, base64url) |
 | Configuration | `images/key-vault/config/vms.json`, sha256 `51cd4430fd1884cd29013d2d554422bf5d7db63934f2a220d4fe3c2d92a718ac` |
 
@@ -78,8 +85,8 @@ master key, so it stays the same across releases of the image.
 Requires Docker that can run privileged containers, git and Python 3.
 
 ```bash
-git clone --branch v0.2.0 https://github.com/chutesai/chutes-key-vault && cd chutes-key-vault
-images/key-vault/build.sh vms out v0.2.0
+git clone --branch v0.3.0 https://github.com/chutesai/chutes-key-vault && cd chutes-key-vault
+images/key-vault/build.sh vms out v0.3.0
 cat out/digest
 ```
 
@@ -130,8 +137,8 @@ check.
    jq '{image_digest, source_commit, kid, public_key}' key-vault.json
    ```
 
-   `image_digest` must be the digest above, `source_commit` the commit of tag `v0.2.0`
-   (`git rev-parse 'v0.2.0^{commit}'`), and `kid` and `public_key` the service key above.
+   `image_digest` must be the digest above, `source_commit` the commit of tag `v0.3.0`
+   (`git rev-parse 'v0.3.0^{commit}'`), and `kid` and `public_key` the service key above.
 2. **The image.** Rebuild it from `source_commit` (Build) and compare `out/digest` with
    `image_digest`.
 3. **The running replicas.** With `attestation.json` from Use, check the token's signature
@@ -171,8 +178,8 @@ check.
 | `src/chutes-key-vault/chutes_key_vault` | The service |
 | `images/key-vault` | `Dockerfile`, `build.sh`, the hashed wheel lock and the site configuration |
 | `src/chutes-attest/chutes_attest` | chutes-attest, the verifier the service uses, pinned by `sources.lock.json` |
-| `src/chutes-guest-common/chutes_guest_common` | The custody wire format, the report-data tags and the recovery phrase format, which the guest uses too |
-| `tests` | Unit tests, the approval vectors and their generator |
+| `src/chutes-guest-common/chutes_guest_common` | The custody wire format, the report-data tags, the recovery phrase format and the runtime events protocol, which the guest uses too |
+| `tests` | Unit tests, the approval and runtime events vectors and their generators |
 
 ## Licence
 
